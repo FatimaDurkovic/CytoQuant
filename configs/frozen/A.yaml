@@ -1,0 +1,5 @@
+# FROZEN 2026-11-28 before any test-split evaluation. Source: configs/algorithm_a.yaml (sha256 83c3e0bf1ca5).
+# Do not edit. Any change must be a new, separately labelled config and run.
+algorithm: A
+params:
+  connectivity: 2

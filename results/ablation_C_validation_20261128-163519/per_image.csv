@@ -1,0 +1,551 @@
+variant,stem,tp,fp,fn,abs_count_error,n_merge_pred,n_split_gt
+without top-hat background subtraction,IXMtest_A02_s1_w1051DAA7C-7042-435F-99F0-1E847D9B42CB,96,4,14,10,8,0
+without top-hat background subtraction,IXMtest_B04_s4_w1F6AEFA0F-AF87-4B3B-A334-698647CFE043,94,0,10,10,6,0
+without top-hat background subtraction,IXMtest_B12_s2_w19F7E0279-D087-4B5E-9899-61971C29CB78,106,4,14,10,7,0
+without top-hat background subtraction,IXMtest_B17_s7_w1215A0A98-4A76-4846-B54A-F7C1EAF84E02,101,2,5,3,2,0
+without top-hat background subtraction,IXMtest_B19_s7_w1E43B84DB-39E2-4BFB-8CB4-554B32098C75,83,4,10,6,4,1
+without top-hat background subtraction,IXMtest_B24_s9_w18C4FE0DD-12CA-4711-9722-3E3105D1E691,36,3,7,4,5,0
+without top-hat background subtraction,IXMtest_C18_s1_w11C16FC59-2E29-496A-803A-89581FDF538A,119,3,23,20,8,1
+without top-hat background subtraction,IXMtest_D02_s8_w1AC6783DF-ED35-4818-8091-E6D02AF4BFBD,90,2,23,21,11,0
+without top-hat background subtraction,IXMtest_D07_s4_w16CF58D03-0B05-41FE-AE73-7298887DEBB1,103,8,28,20,13,0
+without top-hat background subtraction,IXMtest_D19_s6_w1EB1F11AE-4FB6-481F-94D9-40246870F0CB,140,0,12,12,4,0
+without top-hat background subtraction,IXMtest_E06_s3_w1701573EB-CE9A-4D76-8668-0416996E1DCD,45,2,11,9,5,0
+without top-hat background subtraction,IXMtest_E12_s9_w1A811DEC0-ADD9-411A-B5D5-A654C70F253D,121,1,7,6,1,0
+without top-hat background subtraction,IXMtest_F08_s1_w144C3056F-C4DD-4D39-A40F-4F4576A6DBD8,162,4,37,33,4,0
+without top-hat background subtraction,IXMtest_F12_s5_w17F3E9DFC-6705-40A9-B5FE-C60261D73052,117,3,21,18,9,0
+without top-hat background subtraction,IXMtest_F22_s6_w1F4C7ADE4-B68D-4D30-A063-722B87AA2DA1,121,6,31,25,7,0
+without top-hat background subtraction,IXMtest_G10_s3_w1C1257E17-1DBA-4619-B06E-D6DBB8A53088,116,2,24,22,11,0
+without top-hat background subtraction,IXMtest_G12_s6_w16850371E-A405-4D73-9816-F5F68F885D38,135,3,21,18,4,0
+without top-hat background subtraction,IXMtest_G13_s9_w19606195E-12B4-46FF-9B83-1F7FE11B3AFB,65,3,8,5,4,0
+without top-hat background subtraction,IXMtest_G18_s9_w17F495AF2-03D2-4683-BD37-56887F4A3A84,96,2,8,6,5,0
+without top-hat background subtraction,IXMtest_G22_s3_w157F2847B-C953-410E-8F60-956A6023AED4,131,1,15,14,5,0
+without top-hat background subtraction,IXMtest_G22_s5_w1CE8AEFCD-7739-4D60-B112-9D2D73EE05E5,128,2,10,8,2,1
+without top-hat background subtraction,IXMtest_H11_s6_w19DF4E879-8DE4-45D6-840B-305BDDB27076,110,7,17,10,7,3
+without top-hat background subtraction,IXMtest_I01_s4_w1218CC565-C87E-4390-936A-4D3E51BC10DB,64,0,5,5,4,0
+without top-hat background subtraction,IXMtest_I04_s9_w16A5CC270-8B92-42EE-AA4A-855776F7D46B,112,7,51,44,7,0
+without top-hat background subtraction,IXMtest_I07_s4_w1F156255A-3842-46FB-ABF2-9D041E523F86,101,1,17,16,9,0
+without top-hat background subtraction,IXMtest_I08_s2_w11996D679-5D76-4FB8-A681-2014A8999EC8,97,3,8,5,3,0
+without top-hat background subtraction,IXMtest_I11_s6_w1B2DC04C7-2D7D-45C6-9DC2-66D8605FBE63,64,1,6,5,4,0
+without top-hat background subtraction,IXMtest_I16_s9_w1582FD22A-5270-4FDC-868F-5F75808E2321,113,0,10,10,6,0
+without top-hat background subtraction,IXMtest_I18_s3_w1544C8B7A-E092-4F9D-B8D3-C489638D770F,139,3,21,18,6,1
+without top-hat background subtraction,IXMtest_J02_s8_w1D9C198F9-ECF0-4EF7-848D-AC7782CD3C28,101,2,7,5,4,1
+without top-hat background subtraction,IXMtest_J08_s2_w1C146DB1C-05B3-49EF-9C62-1185FD9897AC,146,5,29,24,8,1
+without top-hat background subtraction,IXMtest_J20_s1_w1EEE65E52-7AD8-47C7-A286-6E84C5D77953,134,2,8,6,5,2
+without top-hat background subtraction,IXMtest_K12_s1_w193D6C057-1AA9-4E2F-86EA-2E71961BE68B,77,2,9,7,5,0
+without top-hat background subtraction,IXMtest_K12_s7_w12A7857A5-3C92-4A08-8E81-2CA8A99F67AE,87,28,144,116,3,1
+without top-hat background subtraction,IXMtest_L03_s2_w1AC4550E2-F824-4A58-9CC5-952AD9ECE76A,114,0,5,5,1,0
+without top-hat background subtraction,IXMtest_L05_s2_w1B9C6FAC9-9D48-4184-8D9B-ABFC3BEC1125,133,2,15,13,6,0
+without top-hat background subtraction,IXMtest_L10_s6_w12D12D64C-2639-4CA8-9BB4-99F92C9B7068,0,0,0,0,0,0
+without top-hat background subtraction,IXMtest_L11_s4_w13C057BB5-9CFB-471F-84B5-72F80654CF81,137,5,32,27,7,1
+without top-hat background subtraction,IXMtest_L14_s5_w14B42C89E-7650-44AC-9D7B-50BE61EA307E,141,3,19,16,6,0
+without top-hat background subtraction,IXMtest_M20_s3_w15C73A7C7-F81B-4583-AB8F-0A64336AF070,52,1,11,10,6,0
+without top-hat background subtraction,IXMtest_M23_s8_w118BC311D-A998-4161-8256-22839B2421F2,151,2,11,9,4,0
+without top-hat background subtraction,IXMtest_N12_s7_w166EF3FAB-EA33-4B28-91E3-034A1654BAAE,162,5,40,35,6,1
+without top-hat background subtraction,IXMtest_N18_s2_w1CC5ED51D-86C5-437D-8EDD-E56E4C949B3B,96,9,32,23,2,2
+without top-hat background subtraction,IXMtest_O09_s2_w133C7EDCE-1C7C-41A6-9E52-7AD499E7CDC8,69,0,10,10,6,0
+without top-hat background subtraction,IXMtest_O10_s8_w18F4DB020-BFB7-4F13-B99C-C39F8E54F85D,17,2,3,1,1,0
+without top-hat background subtraction,IXMtest_O13_s3_w12D9C1C9C-C582-4080-B9BE-4807FA3E0843,22,2,2,0,1,0
+without top-hat background subtraction,IXMtest_O16_s2_w1F6F6A3A1-99E4-4029-B734-022806CF6D42,117,1,11,10,6,0
+without top-hat background subtraction,IXMtest_P01_s3_w1A7DC2612-9C11-4656-B100-102AF8FE8B43,62,1,3,2,1,0
+without top-hat background subtraction,IXMtest_P15_s3_w10F5E9699-743C-4177-93CE-27CFD65A925E,97,1,8,7,5,0
+without top-hat background subtraction,IXMtest_P21_s5_w1ACEBEE91-BAFA-49E6-9D97-D07197400A15,95,4,8,4,4,0
+full (tuned C),IXMtest_A02_s1_w1051DAA7C-7042-435F-99F0-1E847D9B42CB,94,5,16,11,9,0
+full (tuned C),IXMtest_B04_s4_w1F6AEFA0F-AF87-4B3B-A334-698647CFE043,90,3,14,11,8,0
+full (tuned C),IXMtest_B12_s2_w19F7E0279-D087-4B5E-9899-61971C29CB78,106,6,14,8,7,1
+full (tuned C),IXMtest_B17_s7_w1215A0A98-4A76-4846-B54A-F7C1EAF84E02,97,3,9,6,5,0
+full (tuned C),IXMtest_B19_s7_w1E43B84DB-39E2-4BFB-8CB4-554B32098C75,83,4,10,6,5,1
+full (tuned C),IXMtest_B24_s9_w18C4FE0DD-12CA-4711-9722-3E3105D1E691,34,4,9,5,6,0
+full (tuned C),IXMtest_C18_s1_w11C16FC59-2E29-496A-803A-89581FDF538A,118,4,24,20,9,0
+full (tuned C),IXMtest_D02_s8_w1AC6783DF-ED35-4818-8091-E6D02AF4BFBD,88,5,25,20,13,0
+full (tuned C),IXMtest_D07_s4_w16CF58D03-0B05-41FE-AE73-7298887DEBB1,102,10,29,19,15,0
+full (tuned C),IXMtest_D19_s6_w1EB1F11AE-4FB6-481F-94D9-40246870F0CB,141,2,11,9,3,0
+full (tuned C),IXMtest_E06_s3_w1701573EB-CE9A-4D76-8668-0416996E1DCD,42,3,14,11,6,0
+full (tuned C),IXMtest_E12_s9_w1A811DEC0-ADD9-411A-B5D5-A654C70F253D,122,2,6,4,2,0
+full (tuned C),IXMtest_F08_s1_w144C3056F-C4DD-4D39-A40F-4F4576A6DBD8,177,5,22,17,7,0
+full (tuned C),IXMtest_F12_s5_w17F3E9DFC-6705-40A9-B5FE-C60261D73052,117,4,21,17,10,0
+full (tuned C),IXMtest_F22_s6_w1F4C7ADE4-B68D-4D30-A063-722B87AA2DA1,126,6,26,20,8,0
+full (tuned C),IXMtest_G10_s3_w1C1257E17-1DBA-4619-B06E-D6DBB8A53088,110,3,30,27,18,0
+full (tuned C),IXMtest_G12_s6_w16850371E-A405-4D73-9816-F5F68F885D38,134,3,22,19,7,1
+full (tuned C),IXMtest_G13_s9_w19606195E-12B4-46FF-9B83-1F7FE11B3AFB,63,3,10,7,6,0
+full (tuned C),IXMtest_G18_s9_w17F495AF2-03D2-4683-BD37-56887F4A3A84,96,2,8,6,5,0
+full (tuned C),IXMtest_G22_s3_w157F2847B-C953-410E-8F60-956A6023AED4,132,2,14,12,5,0
+full (tuned C),IXMtest_G22_s5_w1CE8AEFCD-7739-4D60-B112-9D2D73EE05E5,127,2,11,9,3,1
+full (tuned C),IXMtest_H11_s6_w19DF4E879-8DE4-45D6-840B-305BDDB27076,107,7,20,13,8,2
+full (tuned C),IXMtest_I01_s4_w1218CC565-C87E-4390-936A-4D3E51BC10DB,64,3,5,2,4,0
+full (tuned C),IXMtest_I04_s9_w16A5CC270-8B92-42EE-AA4A-855776F7D46B,112,6,51,45,8,0
+full (tuned C),IXMtest_I07_s4_w1F156255A-3842-46FB-ABF2-9D041E523F86,100,2,18,16,10,0
+full (tuned C),IXMtest_I08_s2_w11996D679-5D76-4FB8-A681-2014A8999EC8,97,3,8,5,3,0
+full (tuned C),IXMtest_I11_s6_w1B2DC04C7-2D7D-45C6-9DC2-66D8605FBE63,66,0,4,4,3,0
+full (tuned C),IXMtest_I16_s9_w1582FD22A-5270-4FDC-868F-5F75808E2321,103,2,20,18,8,0
+full (tuned C),IXMtest_I18_s3_w1544C8B7A-E092-4F9D-B8D3-C489638D770F,139,4,21,17,9,1
+full (tuned C),IXMtest_J02_s8_w1D9C198F9-ECF0-4EF7-848D-AC7782CD3C28,103,1,5,4,4,1
+full (tuned C),IXMtest_J08_s2_w1C146DB1C-05B3-49EF-9C62-1185FD9897AC,150,7,25,18,13,1
+full (tuned C),IXMtest_J20_s1_w1EEE65E52-7AD8-47C7-A286-6E84C5D77953,131,4,11,7,6,2
+full (tuned C),IXMtest_K12_s1_w193D6C057-1AA9-4E2F-86EA-2E71961BE68B,77,2,9,7,5,0
+full (tuned C),IXMtest_K12_s7_w12A7857A5-3C92-4A08-8E81-2CA8A99F67AE,146,21,85,64,6,2
+full (tuned C),IXMtest_L03_s2_w1AC4550E2-F824-4A58-9CC5-952AD9ECE76A,115,1,4,3,2,0
+full (tuned C),IXMtest_L05_s2_w1B9C6FAC9-9D48-4184-8D9B-ABFC3BEC1125,133,3,15,12,8,0
+full (tuned C),IXMtest_L10_s6_w12D12D64C-2639-4CA8-9BB4-99F92C9B7068,0,0,0,0,0,0
+full (tuned C),IXMtest_L11_s4_w13C057BB5-9CFB-471F-84B5-72F80654CF81,138,6,31,25,11,1
+full (tuned C),IXMtest_L14_s5_w14B42C89E-7650-44AC-9D7B-50BE61EA307E,139,4,21,17,8,0
+full (tuned C),IXMtest_M20_s3_w15C73A7C7-F81B-4583-AB8F-0A64336AF070,52,1,11,10,6,0
+full (tuned C),IXMtest_M23_s8_w118BC311D-A998-4161-8256-22839B2421F2,152,3,10,7,7,0
+full (tuned C),IXMtest_N12_s7_w166EF3FAB-EA33-4B28-91E3-034A1654BAAE,168,6,34,28,6,2
+full (tuned C),IXMtest_N18_s2_w1CC5ED51D-86C5-437D-8EDD-E56E4C949B3B,112,6,16,10,4,2
+full (tuned C),IXMtest_O09_s2_w133C7EDCE-1C7C-41A6-9E52-7AD499E7CDC8,69,1,10,9,6,0
+full (tuned C),IXMtest_O10_s8_w18F4DB020-BFB7-4F13-B99C-C39F8E54F85D,17,2,3,1,1,0
+full (tuned C),IXMtest_O13_s3_w12D9C1C9C-C582-4080-B9BE-4807FA3E0843,22,3,2,1,1,0
+full (tuned C),IXMtest_O16_s2_w1F6F6A3A1-99E4-4029-B734-022806CF6D42,117,1,11,10,7,0
+full (tuned C),IXMtest_P01_s3_w1A7DC2612-9C11-4656-B100-102AF8FE8B43,62,1,3,2,1,0
+full (tuned C),IXMtest_P15_s3_w10F5E9699-743C-4177-93CE-27CFD65A925E,96,2,9,7,6,0
+full (tuned C),IXMtest_P21_s5_w1ACEBEE91-BAFA-49E6-9D97-D07197400A15,93,5,10,5,5,0
+without percentile clipping before threshold,IXMtest_A02_s1_w1051DAA7C-7042-435F-99F0-1E847D9B42CB,94,5,16,11,9,0
+without percentile clipping before threshold,IXMtest_B04_s4_w1F6AEFA0F-AF87-4B3B-A334-698647CFE043,90,3,14,11,8,0
+without percentile clipping before threshold,IXMtest_B12_s2_w19F7E0279-D087-4B5E-9899-61971C29CB78,106,6,14,8,7,1
+without percentile clipping before threshold,IXMtest_B17_s7_w1215A0A98-4A76-4846-B54A-F7C1EAF84E02,97,3,9,6,5,0
+without percentile clipping before threshold,IXMtest_B19_s7_w1E43B84DB-39E2-4BFB-8CB4-554B32098C75,83,4,10,6,5,1
+without percentile clipping before threshold,IXMtest_B24_s9_w18C4FE0DD-12CA-4711-9722-3E3105D1E691,34,4,9,5,6,0
+without percentile clipping before threshold,IXMtest_C18_s1_w11C16FC59-2E29-496A-803A-89581FDF538A,118,4,24,20,9,0
+without percentile clipping before threshold,IXMtest_D02_s8_w1AC6783DF-ED35-4818-8091-E6D02AF4BFBD,88,5,25,20,13,0
+without percentile clipping before threshold,IXMtest_D07_s4_w16CF58D03-0B05-41FE-AE73-7298887DEBB1,102,10,29,19,15,0
+without percentile clipping before threshold,IXMtest_D19_s6_w1EB1F11AE-4FB6-481F-94D9-40246870F0CB,141,2,11,9,3,0
+without percentile clipping before threshold,IXMtest_E06_s3_w1701573EB-CE9A-4D76-8668-0416996E1DCD,42,3,14,11,6,0
+without percentile clipping before threshold,IXMtest_E12_s9_w1A811DEC0-ADD9-411A-B5D5-A654C70F253D,122,2,6,4,2,0
+without percentile clipping before threshold,IXMtest_F08_s1_w144C3056F-C4DD-4D39-A40F-4F4576A6DBD8,177,5,22,17,7,0
+without percentile clipping before threshold,IXMtest_F12_s5_w17F3E9DFC-6705-40A9-B5FE-C60261D73052,117,4,21,17,10,0
+without percentile clipping before threshold,IXMtest_F22_s6_w1F4C7ADE4-B68D-4D30-A063-722B87AA2DA1,126,6,26,20,8,0
+without percentile clipping before threshold,IXMtest_G10_s3_w1C1257E17-1DBA-4619-B06E-D6DBB8A53088,110,3,30,27,18,0
+without percentile clipping before threshold,IXMtest_G12_s6_w16850371E-A405-4D73-9816-F5F68F885D38,134,3,22,19,7,1
+without percentile clipping before threshold,IXMtest_G13_s9_w19606195E-12B4-46FF-9B83-1F7FE11B3AFB,63,3,10,7,6,0
+without percentile clipping before threshold,IXMtest_G18_s9_w17F495AF2-03D2-4683-BD37-56887F4A3A84,96,2,8,6,5,0
+without percentile clipping before threshold,IXMtest_G22_s3_w157F2847B-C953-410E-8F60-956A6023AED4,132,2,14,12,5,0
+without percentile clipping before threshold,IXMtest_G22_s5_w1CE8AEFCD-7739-4D60-B112-9D2D73EE05E5,127,2,11,9,3,1
+without percentile clipping before threshold,IXMtest_H11_s6_w19DF4E879-8DE4-45D6-840B-305BDDB27076,107,7,20,13,8,2
+without percentile clipping before threshold,IXMtest_I01_s4_w1218CC565-C87E-4390-936A-4D3E51BC10DB,64,3,5,2,4,0
+without percentile clipping before threshold,IXMtest_I04_s9_w16A5CC270-8B92-42EE-AA4A-855776F7D46B,112,6,51,45,8,0
+without percentile clipping before threshold,IXMtest_I07_s4_w1F156255A-3842-46FB-ABF2-9D041E523F86,100,2,18,16,10,0
+without percentile clipping before threshold,IXMtest_I08_s2_w11996D679-5D76-4FB8-A681-2014A8999EC8,97,3,8,5,3,0
+without percentile clipping before threshold,IXMtest_I11_s6_w1B2DC04C7-2D7D-45C6-9DC2-66D8605FBE63,66,0,4,4,3,0
+without percentile clipping before threshold,IXMtest_I16_s9_w1582FD22A-5270-4FDC-868F-5F75808E2321,103,2,20,18,8,0
+without percentile clipping before threshold,IXMtest_I18_s3_w1544C8B7A-E092-4F9D-B8D3-C489638D770F,139,4,21,17,9,1
+without percentile clipping before threshold,IXMtest_J02_s8_w1D9C198F9-ECF0-4EF7-848D-AC7782CD3C28,103,1,5,4,4,1
+without percentile clipping before threshold,IXMtest_J08_s2_w1C146DB1C-05B3-49EF-9C62-1185FD9897AC,150,7,25,18,13,1
+without percentile clipping before threshold,IXMtest_J20_s1_w1EEE65E52-7AD8-47C7-A286-6E84C5D77953,131,4,11,7,6,2
+without percentile clipping before threshold,IXMtest_K12_s1_w193D6C057-1AA9-4E2F-86EA-2E71961BE68B,77,2,9,7,5,0
+without percentile clipping before threshold,IXMtest_K12_s7_w12A7857A5-3C92-4A08-8E81-2CA8A99F67AE,146,21,85,64,6,2
+without percentile clipping before threshold,IXMtest_L03_s2_w1AC4550E2-F824-4A58-9CC5-952AD9ECE76A,115,1,4,3,2,0
+without percentile clipping before threshold,IXMtest_L05_s2_w1B9C6FAC9-9D48-4184-8D9B-ABFC3BEC1125,133,3,15,12,8,0
+without percentile clipping before threshold,IXMtest_L10_s6_w12D12D64C-2639-4CA8-9BB4-99F92C9B7068,0,0,0,0,0,0
+without percentile clipping before threshold,IXMtest_L11_s4_w13C057BB5-9CFB-471F-84B5-72F80654CF81,138,6,31,25,11,1
+without percentile clipping before threshold,IXMtest_L14_s5_w14B42C89E-7650-44AC-9D7B-50BE61EA307E,139,4,21,17,8,0
+without percentile clipping before threshold,IXMtest_M20_s3_w15C73A7C7-F81B-4583-AB8F-0A64336AF070,52,1,11,10,7,0
+without percentile clipping before threshold,IXMtest_M23_s8_w118BC311D-A998-4161-8256-22839B2421F2,152,3,10,7,7,0
+without percentile clipping before threshold,IXMtest_N12_s7_w166EF3FAB-EA33-4B28-91E3-034A1654BAAE,168,6,34,28,6,2
+without percentile clipping before threshold,IXMtest_N18_s2_w1CC5ED51D-86C5-437D-8EDD-E56E4C949B3B,112,6,16,10,4,2
+without percentile clipping before threshold,IXMtest_O09_s2_w133C7EDCE-1C7C-41A6-9E52-7AD499E7CDC8,69,1,10,9,6,0
+without percentile clipping before threshold,IXMtest_O10_s8_w18F4DB020-BFB7-4F13-B99C-C39F8E54F85D,17,2,3,1,1,0
+without percentile clipping before threshold,IXMtest_O13_s3_w12D9C1C9C-C582-4080-B9BE-4807FA3E0843,22,3,2,1,1,0
+without percentile clipping before threshold,IXMtest_O16_s2_w1F6F6A3A1-99E4-4029-B734-022806CF6D42,117,1,11,10,7,0
+without percentile clipping before threshold,IXMtest_P01_s3_w1A7DC2612-9C11-4656-B100-102AF8FE8B43,62,1,3,2,1,0
+without percentile clipping before threshold,IXMtest_P15_s3_w10F5E9699-743C-4177-93CE-27CFD65A925E,96,2,9,7,6,0
+without percentile clipping before threshold,IXMtest_P21_s5_w1ACEBEE91-BAFA-49E6-9D97-D07197400A15,93,5,10,5,5,0
+without watershed separation,IXMtest_A02_s1_w1051DAA7C-7042-435F-99F0-1E847D9B42CB,78,7,32,25,12,0
+without watershed separation,IXMtest_B04_s4_w1F6AEFA0F-AF87-4B3B-A334-698647CFE043,72,7,32,25,14,0
+without watershed separation,IXMtest_B12_s2_w19F7E0279-D087-4B5E-9899-61971C29CB78,78,16,42,26,18,0
+without watershed separation,IXMtest_B17_s7_w1215A0A98-4A76-4846-B54A-F7C1EAF84E02,72,9,34,25,13,0
+without watershed separation,IXMtest_B19_s7_w1E43B84DB-39E2-4BFB-8CB4-554B32098C75,78,6,15,9,8,0
+without watershed separation,IXMtest_B24_s9_w18C4FE0DD-12CA-4711-9722-3E3105D1E691,28,7,15,8,9,0
+without watershed separation,IXMtest_C18_s1_w11C16FC59-2E29-496A-803A-89581FDF538A,97,7,45,38,14,0
+without watershed separation,IXMtest_D02_s8_w1AC6783DF-ED35-4818-8091-E6D02AF4BFBD,65,15,48,33,22,0
+without watershed separation,IXMtest_D07_s4_w16CF58D03-0B05-41FE-AE73-7298887DEBB1,74,15,57,42,24,0
+without watershed separation,IXMtest_D19_s6_w1EB1F11AE-4FB6-481F-94D9-40246870F0CB,102,8,50,42,18,0
+without watershed separation,IXMtest_E06_s3_w1701573EB-CE9A-4D76-8668-0416996E1DCD,26,8,30,22,9,0
+without watershed separation,IXMtest_E12_s9_w1A811DEC0-ADD9-411A-B5D5-A654C70F253D,89,10,39,29,16,0
+without watershed separation,IXMtest_F08_s1_w144C3056F-C4DD-4D39-A40F-4F4576A6DBD8,132,9,67,58,23,0
+without watershed separation,IXMtest_F12_s5_w17F3E9DFC-6705-40A9-B5FE-C60261D73052,93,8,45,37,15,0
+without watershed separation,IXMtest_F22_s6_w1F4C7ADE4-B68D-4D30-A063-722B87AA2DA1,101,10,51,41,16,0
+without watershed separation,IXMtest_G10_s3_w1C1257E17-1DBA-4619-B06E-D6DBB8A53088,81,7,59,52,14,0
+without watershed separation,IXMtest_G12_s6_w16850371E-A405-4D73-9816-F5F68F885D38,107,5,49,44,12,0
+without watershed separation,IXMtest_G13_s9_w19606195E-12B4-46FF-9B83-1F7FE11B3AFB,50,4,23,19,7,0
+without watershed separation,IXMtest_G18_s9_w17F495AF2-03D2-4683-BD37-56887F4A3A84,80,7,24,17,11,0
+without watershed separation,IXMtest_G22_s3_w157F2847B-C953-410E-8F60-956A6023AED4,97,7,49,42,13,0
+without watershed separation,IXMtest_G22_s5_w1CE8AEFCD-7739-4D60-B112-9D2D73EE05E5,105,7,33,26,9,0
+without watershed separation,IXMtest_H11_s6_w19DF4E879-8DE4-45D6-840B-305BDDB27076,92,8,35,27,17,0
+without watershed separation,IXMtest_I01_s4_w1218CC565-C87E-4390-936A-4D3E51BC10DB,63,5,6,1,5,0
+without watershed separation,IXMtest_I04_s9_w16A5CC270-8B92-42EE-AA4A-855776F7D46B,79,12,84,72,13,0
+without watershed separation,IXMtest_I07_s4_w1F156255A-3842-46FB-ABF2-9D041E523F86,85,11,33,22,18,0
+without watershed separation,IXMtest_I08_s2_w11996D679-5D76-4FB8-A681-2014A8999EC8,80,9,25,16,10,0
+without watershed separation,IXMtest_I11_s6_w1B2DC04C7-2D7D-45C6-9DC2-66D8605FBE63,49,6,21,15,9,0
+without watershed separation,IXMtest_I16_s9_w1582FD22A-5270-4FDC-868F-5F75808E2321,93,4,30,26,11,0
+without watershed separation,IXMtest_I18_s3_w1544C8B7A-E092-4F9D-B8D3-C489638D770F,110,9,50,41,21,0
+without watershed separation,IXMtest_J02_s8_w1D9C198F9-ECF0-4EF7-848D-AC7782CD3C28,81,5,27,22,11,0
+without watershed separation,IXMtest_J08_s2_w1C146DB1C-05B3-49EF-9C62-1185FD9897AC,101,16,74,58,27,0
+without watershed separation,IXMtest_J20_s1_w1EEE65E52-7AD8-47C7-A286-6E84C5D77953,102,6,40,34,16,0
+without watershed separation,IXMtest_K12_s1_w193D6C057-1AA9-4E2F-86EA-2E71961BE68B,64,7,22,15,11,0
+without watershed separation,IXMtest_K12_s7_w12A7857A5-3C92-4A08-8E81-2CA8A99F67AE,112,19,119,100,14,0
+without watershed separation,IXMtest_L03_s2_w1AC4550E2-F824-4A58-9CC5-952AD9ECE76A,94,7,25,18,11,0
+without watershed separation,IXMtest_L05_s2_w1B9C6FAC9-9D48-4184-8D9B-ABFC3BEC1125,100,9,48,39,15,0
+without watershed separation,IXMtest_L10_s6_w12D12D64C-2639-4CA8-9BB4-99F92C9B7068,0,0,0,0,0,0
+without watershed separation,IXMtest_L11_s4_w13C057BB5-9CFB-471F-84B5-72F80654CF81,97,11,72,61,16,0
+without watershed separation,IXMtest_L14_s5_w14B42C89E-7650-44AC-9D7B-50BE61EA307E,88,16,72,56,24,0
+without watershed separation,IXMtest_M20_s3_w15C73A7C7-F81B-4583-AB8F-0A64336AF070,48,2,15,13,6,0
+without watershed separation,IXMtest_M23_s8_w118BC311D-A998-4161-8256-22839B2421F2,111,9,51,42,20,0
+without watershed separation,IXMtest_N12_s7_w166EF3FAB-EA33-4B28-91E3-034A1654BAAE,124,9,78,69,26,0
+without watershed separation,IXMtest_N18_s2_w1CC5ED51D-86C5-437D-8EDD-E56E4C949B3B,80,15,48,33,15,0
+without watershed separation,IXMtest_O09_s2_w133C7EDCE-1C7C-41A6-9E52-7AD499E7CDC8,61,3,18,15,9,0
+without watershed separation,IXMtest_O10_s8_w18F4DB020-BFB7-4F13-B99C-C39F8E54F85D,12,4,8,4,3,0
+without watershed separation,IXMtest_O13_s3_w12D9C1C9C-C582-4080-B9BE-4807FA3E0843,21,3,3,0,2,0
+without watershed separation,IXMtest_O16_s2_w1F6F6A3A1-99E4-4029-B734-022806CF6D42,99,7,29,22,15,0
+without watershed separation,IXMtest_P01_s3_w1A7DC2612-9C11-4656-B100-102AF8FE8B43,48,8,17,9,8,0
+without watershed separation,IXMtest_P15_s3_w10F5E9699-743C-4177-93CE-27CFD65A925E,66,8,39,31,12,0
+without watershed separation,IXMtest_P21_s5_w1ACEBEE91-BAFA-49E6-9D97-D07197400A15,85,9,18,9,10,0
+without alternative threshold rule (-> Otsu),IXMtest_A02_s1_w1051DAA7C-7042-435F-99F0-1E847D9B42CB,95,1,15,14,6,0
+without alternative threshold rule (-> Otsu),IXMtest_B04_s4_w1F6AEFA0F-AF87-4B3B-A334-698647CFE043,86,4,18,14,0,1
+without alternative threshold rule (-> Otsu),IXMtest_B12_s2_w19F7E0279-D087-4B5E-9899-61971C29CB78,107,3,13,10,3,0
+without alternative threshold rule (-> Otsu),IXMtest_B17_s7_w1215A0A98-4A76-4846-B54A-F7C1EAF84E02,99,1,7,6,1,0
+without alternative threshold rule (-> Otsu),IXMtest_B19_s7_w1E43B84DB-39E2-4BFB-8CB4-554B32098C75,82,1,11,10,4,1
+without alternative threshold rule (-> Otsu),IXMtest_B24_s9_w18C4FE0DD-12CA-4711-9722-3E3105D1E691,34,1,9,8,3,0
+without alternative threshold rule (-> Otsu),IXMtest_C18_s1_w11C16FC59-2E29-496A-803A-89581FDF538A,116,4,26,22,2,1
+without alternative threshold rule (-> Otsu),IXMtest_D02_s8_w1AC6783DF-ED35-4818-8091-E6D02AF4BFBD,91,2,22,20,5,0
+without alternative threshold rule (-> Otsu),IXMtest_D07_s4_w16CF58D03-0B05-41FE-AE73-7298887DEBB1,100,8,31,23,9,1
+without alternative threshold rule (-> Otsu),IXMtest_D19_s6_w1EB1F11AE-4FB6-481F-94D9-40246870F0CB,138,3,14,11,3,0
+without alternative threshold rule (-> Otsu),IXMtest_E06_s3_w1701573EB-CE9A-4D76-8668-0416996E1DCD,44,1,12,11,2,0
+without alternative threshold rule (-> Otsu),IXMtest_E12_s9_w1A811DEC0-ADD9-411A-B5D5-A654C70F253D,120,0,8,8,0,0
+without alternative threshold rule (-> Otsu),IXMtest_F08_s1_w144C3056F-C4DD-4D39-A40F-4F4576A6DBD8,177,5,22,17,7,0
+without alternative threshold rule (-> Otsu),IXMtest_F12_s5_w17F3E9DFC-6705-40A9-B5FE-C60261D73052,115,4,23,19,3,0
+without alternative threshold rule (-> Otsu),IXMtest_F22_s6_w1F4C7ADE4-B68D-4D30-A063-722B87AA2DA1,1,1,151,150,0,0
+without alternative threshold rule (-> Otsu),IXMtest_G10_s3_w1C1257E17-1DBA-4619-B06E-D6DBB8A53088,114,3,26,23,8,0
+without alternative threshold rule (-> Otsu),IXMtest_G12_s6_w16850371E-A405-4D73-9816-F5F68F885D38,135,2,21,19,4,0
+without alternative threshold rule (-> Otsu),IXMtest_G13_s9_w19606195E-12B4-46FF-9B83-1F7FE11B3AFB,67,0,6,6,3,0
+without alternative threshold rule (-> Otsu),IXMtest_G18_s9_w17F495AF2-03D2-4683-BD37-56887F4A3A84,93,2,11,9,4,0
+without alternative threshold rule (-> Otsu),IXMtest_G22_s3_w157F2847B-C953-410E-8F60-956A6023AED4,130,4,16,12,3,2
+without alternative threshold rule (-> Otsu),IXMtest_G22_s5_w1CE8AEFCD-7739-4D60-B112-9D2D73EE05E5,127,1,11,10,2,1
+without alternative threshold rule (-> Otsu),IXMtest_H11_s6_w19DF4E879-8DE4-45D6-840B-305BDDB27076,113,5,14,9,6,3
+without alternative threshold rule (-> Otsu),IXMtest_I01_s4_w1218CC565-C87E-4390-936A-4D3E51BC10DB,60,0,9,9,2,0
+without alternative threshold rule (-> Otsu),IXMtest_I04_s9_w16A5CC270-8B92-42EE-AA4A-855776F7D46B,111,2,52,50,4,0
+without alternative threshold rule (-> Otsu),IXMtest_I07_s4_w1F156255A-3842-46FB-ABF2-9D041E523F86,98,2,20,18,8,0
+without alternative threshold rule (-> Otsu),IXMtest_I08_s2_w11996D679-5D76-4FB8-A681-2014A8999EC8,97,1,8,7,2,0
+without alternative threshold rule (-> Otsu),IXMtest_I11_s6_w1B2DC04C7-2D7D-45C6-9DC2-66D8605FBE63,63,0,7,7,2,0
+without alternative threshold rule (-> Otsu),IXMtest_I16_s9_w1582FD22A-5270-4FDC-868F-5F75808E2321,113,1,10,9,3,0
+without alternative threshold rule (-> Otsu),IXMtest_I18_s3_w1544C8B7A-E092-4F9D-B8D3-C489638D770F,137,4,23,19,6,1
+without alternative threshold rule (-> Otsu),IXMtest_J02_s8_w1D9C198F9-ECF0-4EF7-848D-AC7782CD3C28,98,4,10,6,1,2
+without alternative threshold rule (-> Otsu),IXMtest_J08_s2_w1C146DB1C-05B3-49EF-9C62-1185FD9897AC,150,3,25,22,8,0
+without alternative threshold rule (-> Otsu),IXMtest_J20_s1_w1EEE65E52-7AD8-47C7-A286-6E84C5D77953,129,5,13,8,4,2
+without alternative threshold rule (-> Otsu),IXMtest_K12_s1_w193D6C057-1AA9-4E2F-86EA-2E71961BE68B,78,1,8,7,2,0
+without alternative threshold rule (-> Otsu),IXMtest_K12_s7_w12A7857A5-3C92-4A08-8E81-2CA8A99F67AE,146,21,85,64,6,2
+without alternative threshold rule (-> Otsu),IXMtest_L03_s2_w1AC4550E2-F824-4A58-9CC5-952AD9ECE76A,110,0,9,9,0,0
+without alternative threshold rule (-> Otsu),IXMtest_L05_s2_w1B9C6FAC9-9D48-4184-8D9B-ABFC3BEC1125,130,2,18,16,5,0
+without alternative threshold rule (-> Otsu),IXMtest_L10_s6_w12D12D64C-2639-4CA8-9BB4-99F92C9B7068,0,0,0,0,0,0
+without alternative threshold rule (-> Otsu),IXMtest_L11_s4_w13C057BB5-9CFB-471F-84B5-72F80654CF81,132,6,37,31,8,0
+without alternative threshold rule (-> Otsu),IXMtest_L14_s5_w14B42C89E-7650-44AC-9D7B-50BE61EA307E,140,2,20,18,4,0
+without alternative threshold rule (-> Otsu),IXMtest_M20_s3_w15C73A7C7-F81B-4583-AB8F-0A64336AF070,48,2,15,13,2,0
+without alternative threshold rule (-> Otsu),IXMtest_M23_s8_w118BC311D-A998-4161-8256-22839B2421F2,151,2,11,9,3,0
+without alternative threshold rule (-> Otsu),IXMtest_N12_s7_w166EF3FAB-EA33-4B28-91E3-034A1654BAAE,168,6,34,28,6,2
+without alternative threshold rule (-> Otsu),IXMtest_N18_s2_w1CC5ED51D-86C5-437D-8EDD-E56E4C949B3B,105,2,23,21,3,1
+without alternative threshold rule (-> Otsu),IXMtest_O09_s2_w133C7EDCE-1C7C-41A6-9E52-7AD499E7CDC8,66,1,13,12,1,0
+without alternative threshold rule (-> Otsu),IXMtest_O10_s8_w18F4DB020-BFB7-4F13-B99C-C39F8E54F85D,18,0,2,2,1,0
+without alternative threshold rule (-> Otsu),IXMtest_O13_s3_w12D9C1C9C-C582-4080-B9BE-4807FA3E0843,23,1,1,0,0,0
+without alternative threshold rule (-> Otsu),IXMtest_O16_s2_w1F6F6A3A1-99E4-4029-B734-022806CF6D42,115,0,13,13,6,0
+without alternative threshold rule (-> Otsu),IXMtest_P01_s3_w1A7DC2612-9C11-4656-B100-102AF8FE8B43,59,2,6,4,1,0
+without alternative threshold rule (-> Otsu),IXMtest_P15_s3_w10F5E9699-743C-4177-93CE-27CFD65A925E,96,1,9,8,3,0
+without alternative threshold rule (-> Otsu),IXMtest_P21_s5_w1ACEBEE91-BAFA-49E6-9D97-D07197400A15,90,1,13,12,3,0
+without noise floor on threshold,IXMtest_A02_s1_w1051DAA7C-7042-435F-99F0-1E847D9B42CB,92,8,18,10,9,0
+without noise floor on threshold,IXMtest_B04_s4_w1F6AEFA0F-AF87-4B3B-A334-698647CFE043,90,3,14,11,8,0
+without noise floor on threshold,IXMtest_B12_s2_w19F7E0279-D087-4B5E-9899-61971C29CB78,106,6,14,8,7,1
+without noise floor on threshold,IXMtest_B17_s7_w1215A0A98-4A76-4846-B54A-F7C1EAF84E02,97,3,9,6,5,0
+without noise floor on threshold,IXMtest_B19_s7_w1E43B84DB-39E2-4BFB-8CB4-554B32098C75,83,4,10,6,5,1
+without noise floor on threshold,IXMtest_B24_s9_w18C4FE0DD-12CA-4711-9722-3E3105D1E691,34,4,9,5,6,0
+without noise floor on threshold,IXMtest_C18_s1_w11C16FC59-2E29-496A-803A-89581FDF538A,116,7,26,19,12,1
+without noise floor on threshold,IXMtest_D02_s8_w1AC6783DF-ED35-4818-8091-E6D02AF4BFBD,88,5,25,20,13,0
+without noise floor on threshold,IXMtest_D07_s4_w16CF58D03-0B05-41FE-AE73-7298887DEBB1,101,8,30,22,16,0
+without noise floor on threshold,IXMtest_D19_s6_w1EB1F11AE-4FB6-481F-94D9-40246870F0CB,132,6,20,14,9,0
+without noise floor on threshold,IXMtest_E06_s3_w1701573EB-CE9A-4D76-8668-0416996E1DCD,42,3,14,11,6,0
+without noise floor on threshold,IXMtest_E12_s9_w1A811DEC0-ADD9-411A-B5D5-A654C70F253D,118,4,10,6,5,0
+without noise floor on threshold,IXMtest_F08_s1_w144C3056F-C4DD-4D39-A40F-4F4576A6DBD8,162,11,37,26,21,0
+without noise floor on threshold,IXMtest_F12_s5_w17F3E9DFC-6705-40A9-B5FE-C60261D73052,113,5,25,20,10,0
+without noise floor on threshold,IXMtest_F22_s6_w1F4C7ADE4-B68D-4D30-A063-722B87AA2DA1,123,9,29,20,14,0
+without noise floor on threshold,IXMtest_G10_s3_w1C1257E17-1DBA-4619-B06E-D6DBB8A53088,109,8,31,23,17,0
+without noise floor on threshold,IXMtest_G12_s6_w16850371E-A405-4D73-9816-F5F68F885D38,129,7,27,20,10,0
+without noise floor on threshold,IXMtest_G13_s9_w19606195E-12B4-46FF-9B83-1F7FE11B3AFB,63,3,10,7,6,0
+without noise floor on threshold,IXMtest_G18_s9_w17F495AF2-03D2-4683-BD37-56887F4A3A84,90,7,14,7,6,0
+without noise floor on threshold,IXMtest_G22_s3_w157F2847B-C953-410E-8F60-956A6023AED4,125,5,21,16,12,0
+without noise floor on threshold,IXMtest_G22_s5_w1CE8AEFCD-7739-4D60-B112-9D2D73EE05E5,123,4,15,11,7,0
+without noise floor on threshold,IXMtest_H11_s6_w19DF4E879-8DE4-45D6-840B-305BDDB27076,107,8,20,12,9,2
+without noise floor on threshold,IXMtest_I01_s4_w1218CC565-C87E-4390-936A-4D3E51BC10DB,64,3,5,2,4,0
+without noise floor on threshold,IXMtest_I04_s9_w16A5CC270-8B92-42EE-AA4A-855776F7D46B,105,12,58,46,14,0
+without noise floor on threshold,IXMtest_I07_s4_w1F156255A-3842-46FB-ABF2-9D041E523F86,99,2,19,17,11,0
+without noise floor on threshold,IXMtest_I08_s2_w11996D679-5D76-4FB8-A681-2014A8999EC8,95,4,10,6,4,0
+without noise floor on threshold,IXMtest_I11_s6_w1B2DC04C7-2D7D-45C6-9DC2-66D8605FBE63,66,0,4,4,3,0
+without noise floor on threshold,IXMtest_I16_s9_w1582FD22A-5270-4FDC-868F-5F75808E2321,104,3,19,16,10,0
+without noise floor on threshold,IXMtest_I18_s3_w1544C8B7A-E092-4F9D-B8D3-C489638D770F,130,8,30,22,12,0
+without noise floor on threshold,IXMtest_J02_s8_w1D9C198F9-ECF0-4EF7-848D-AC7782CD3C28,99,3,9,6,5,1
+without noise floor on threshold,IXMtest_J08_s2_w1C146DB1C-05B3-49EF-9C62-1185FD9897AC,138,14,37,23,17,2
+without noise floor on threshold,IXMtest_J20_s1_w1EEE65E52-7AD8-47C7-A286-6E84C5D77953,131,4,11,7,6,2
+without noise floor on threshold,IXMtest_K12_s1_w193D6C057-1AA9-4E2F-86EA-2E71961BE68B,78,2,8,6,5,0
+without noise floor on threshold,IXMtest_K12_s7_w12A7857A5-3C92-4A08-8E81-2CA8A99F67AE,161,18,70,52,29,0
+without noise floor on threshold,IXMtest_L03_s2_w1AC4550E2-F824-4A58-9CC5-952AD9ECE76A,110,2,9,7,5,0
+without noise floor on threshold,IXMtest_L05_s2_w1B9C6FAC9-9D48-4184-8D9B-ABFC3BEC1125,121,10,27,17,12,0
+without noise floor on threshold,IXMtest_L10_s6_w12D12D64C-2639-4CA8-9BB4-99F92C9B7068,0,1411,0,1411,0,0
+without noise floor on threshold,IXMtest_L11_s4_w13C057BB5-9CFB-471F-84B5-72F80654CF81,136,11,33,22,16,0
+without noise floor on threshold,IXMtest_L14_s5_w14B42C89E-7650-44AC-9D7B-50BE61EA307E,132,8,28,20,11,0
+without noise floor on threshold,IXMtest_M20_s3_w15C73A7C7-F81B-4583-AB8F-0A64336AF070,52,1,11,10,6,0
+without noise floor on threshold,IXMtest_M23_s8_w118BC311D-A998-4161-8256-22839B2421F2,141,9,21,12,12,0
+without noise floor on threshold,IXMtest_N12_s7_w166EF3FAB-EA33-4B28-91E3-034A1654BAAE,157,7,45,38,15,0
+without noise floor on threshold,IXMtest_N18_s2_w1CC5ED51D-86C5-437D-8EDD-E56E4C949B3B,113,10,15,5,6,2
+without noise floor on threshold,IXMtest_O09_s2_w133C7EDCE-1C7C-41A6-9E52-7AD499E7CDC8,69,1,10,9,6,0
+without noise floor on threshold,IXMtest_O10_s8_w18F4DB020-BFB7-4F13-B99C-C39F8E54F85D,17,2,3,1,1,0
+without noise floor on threshold,IXMtest_O13_s3_w12D9C1C9C-C582-4080-B9BE-4807FA3E0843,22,3,2,1,1,0
+without noise floor on threshold,IXMtest_O16_s2_w1F6F6A3A1-99E4-4029-B734-022806CF6D42,116,3,12,9,8,0
+without noise floor on threshold,IXMtest_P01_s3_w1A7DC2612-9C11-4656-B100-102AF8FE8B43,62,1,3,2,1,0
+without noise floor on threshold,IXMtest_P15_s3_w10F5E9699-743C-4177-93CE-27CFD65A925E,96,2,9,7,6,0
+without noise floor on threshold,IXMtest_P21_s5_w1ACEBEE91-BAFA-49E6-9D97-D07197400A15,91,6,12,6,6,0
+without intensity-weighted markers (-> distance),IXMtest_A02_s1_w1051DAA7C-7042-435F-99F0-1E847D9B42CB,90,7,20,13,10,0
+without intensity-weighted markers (-> distance),IXMtest_B04_s4_w1F6AEFA0F-AF87-4B3B-A334-698647CFE043,90,3,14,11,8,0
+without intensity-weighted markers (-> distance),IXMtest_B12_s2_w19F7E0279-D087-4B5E-9899-61971C29CB78,102,7,18,11,9,0
+without intensity-weighted markers (-> distance),IXMtest_B17_s7_w1215A0A98-4A76-4846-B54A-F7C1EAF84E02,97,3,9,6,7,0
+without intensity-weighted markers (-> distance),IXMtest_B19_s7_w1E43B84DB-39E2-4BFB-8CB4-554B32098C75,81,4,12,8,7,0
+without intensity-weighted markers (-> distance),IXMtest_B24_s9_w18C4FE0DD-12CA-4711-9722-3E3105D1E691,34,4,9,5,6,0
+without intensity-weighted markers (-> distance),IXMtest_C18_s1_w11C16FC59-2E29-496A-803A-89581FDF538A,116,6,26,20,9,1
+without intensity-weighted markers (-> distance),IXMtest_D02_s8_w1AC6783DF-ED35-4818-8091-E6D02AF4BFBD,88,6,25,19,14,0
+without intensity-weighted markers (-> distance),IXMtest_D07_s4_w16CF58D03-0B05-41FE-AE73-7298887DEBB1,102,10,29,19,15,0
+without intensity-weighted markers (-> distance),IXMtest_D19_s6_w1EB1F11AE-4FB6-481F-94D9-40246870F0CB,142,1,10,9,3,0
+without intensity-weighted markers (-> distance),IXMtest_E06_s3_w1701573EB-CE9A-4D76-8668-0416996E1DCD,42,3,14,11,6,0
+without intensity-weighted markers (-> distance),IXMtest_E12_s9_w1A811DEC0-ADD9-411A-B5D5-A654C70F253D,121,2,7,5,3,0
+without intensity-weighted markers (-> distance),IXMtest_F08_s1_w144C3056F-C4DD-4D39-A40F-4F4576A6DBD8,176,6,23,17,8,1
+without intensity-weighted markers (-> distance),IXMtest_F12_s5_w17F3E9DFC-6705-40A9-B5FE-C60261D73052,115,5,23,18,10,0
+without intensity-weighted markers (-> distance),IXMtest_F22_s6_w1F4C7ADE4-B68D-4D30-A063-722B87AA2DA1,126,7,26,19,7,0
+without intensity-weighted markers (-> distance),IXMtest_G10_s3_w1C1257E17-1DBA-4619-B06E-D6DBB8A53088,108,5,32,27,16,0
+without intensity-weighted markers (-> distance),IXMtest_G12_s6_w16850371E-A405-4D73-9816-F5F68F885D38,133,3,23,20,8,1
+without intensity-weighted markers (-> distance),IXMtest_G13_s9_w19606195E-12B4-46FF-9B83-1F7FE11B3AFB,62,3,11,8,6,0
+without intensity-weighted markers (-> distance),IXMtest_G18_s9_w17F495AF2-03D2-4683-BD37-56887F4A3A84,94,4,10,6,6,1
+without intensity-weighted markers (-> distance),IXMtest_G22_s3_w157F2847B-C953-410E-8F60-956A6023AED4,129,3,17,14,7,0
+without intensity-weighted markers (-> distance),IXMtest_G22_s5_w1CE8AEFCD-7739-4D60-B112-9D2D73EE05E5,125,4,13,9,3,2
+without intensity-weighted markers (-> distance),IXMtest_H11_s6_w19DF4E879-8DE4-45D6-840B-305BDDB27076,104,8,23,15,10,2
+without intensity-weighted markers (-> distance),IXMtest_I01_s4_w1218CC565-C87E-4390-936A-4D3E51BC10DB,64,4,5,1,4,0
+without intensity-weighted markers (-> distance),IXMtest_I04_s9_w16A5CC270-8B92-42EE-AA4A-855776F7D46B,107,10,56,46,11,0
+without intensity-weighted markers (-> distance),IXMtest_I07_s4_w1F156255A-3842-46FB-ABF2-9D041E523F86,99,2,19,17,11,0
+without intensity-weighted markers (-> distance),IXMtest_I08_s2_w11996D679-5D76-4FB8-A681-2014A8999EC8,94,4,11,7,4,0
+without intensity-weighted markers (-> distance),IXMtest_I11_s6_w1B2DC04C7-2D7D-45C6-9DC2-66D8605FBE63,63,1,7,6,4,0
+without intensity-weighted markers (-> distance),IXMtest_I16_s9_w1582FD22A-5270-4FDC-868F-5F75808E2321,103,2,20,18,8,0
+without intensity-weighted markers (-> distance),IXMtest_I18_s3_w1544C8B7A-E092-4F9D-B8D3-C489638D770F,138,4,22,18,10,1
+without intensity-weighted markers (-> distance),IXMtest_J02_s8_w1D9C198F9-ECF0-4EF7-848D-AC7782CD3C28,98,1,10,9,6,0
+without intensity-weighted markers (-> distance),IXMtest_J08_s2_w1C146DB1C-05B3-49EF-9C62-1185FD9897AC,143,12,32,20,15,1
+without intensity-weighted markers (-> distance),IXMtest_J20_s1_w1EEE65E52-7AD8-47C7-A286-6E84C5D77953,131,4,11,7,6,2
+without intensity-weighted markers (-> distance),IXMtest_K12_s1_w193D6C057-1AA9-4E2F-86EA-2E71961BE68B,77,2,9,7,5,0
+without intensity-weighted markers (-> distance),IXMtest_K12_s7_w12A7857A5-3C92-4A08-8E81-2CA8A99F67AE,146,21,85,64,6,3
+without intensity-weighted markers (-> distance),IXMtest_L03_s2_w1AC4550E2-F824-4A58-9CC5-952AD9ECE76A,111,3,8,5,4,0
+without intensity-weighted markers (-> distance),IXMtest_L05_s2_w1B9C6FAC9-9D48-4184-8D9B-ABFC3BEC1125,130,3,18,15,9,0
+without intensity-weighted markers (-> distance),IXMtest_L10_s6_w12D12D64C-2639-4CA8-9BB4-99F92C9B7068,0,0,0,0,0,0
+without intensity-weighted markers (-> distance),IXMtest_L11_s4_w13C057BB5-9CFB-471F-84B5-72F80654CF81,137,7,32,25,12,1
+without intensity-weighted markers (-> distance),IXMtest_L14_s5_w14B42C89E-7650-44AC-9D7B-50BE61EA307E,139,4,21,17,8,0
+without intensity-weighted markers (-> distance),IXMtest_M20_s3_w15C73A7C7-F81B-4583-AB8F-0A64336AF070,49,2,14,12,6,0
+without intensity-weighted markers (-> distance),IXMtest_M23_s8_w118BC311D-A998-4161-8256-22839B2421F2,152,3,10,7,7,0
+without intensity-weighted markers (-> distance),IXMtest_N12_s7_w166EF3FAB-EA33-4B28-91E3-034A1654BAAE,170,9,32,23,5,3
+without intensity-weighted markers (-> distance),IXMtest_N18_s2_w1CC5ED51D-86C5-437D-8EDD-E56E4C949B3B,112,7,16,9,4,2
+without intensity-weighted markers (-> distance),IXMtest_O09_s2_w133C7EDCE-1C7C-41A6-9E52-7AD499E7CDC8,69,1,10,9,6,0
+without intensity-weighted markers (-> distance),IXMtest_O10_s8_w18F4DB020-BFB7-4F13-B99C-C39F8E54F85D,16,2,4,2,1,0
+without intensity-weighted markers (-> distance),IXMtest_O13_s3_w12D9C1C9C-C582-4080-B9BE-4807FA3E0843,21,3,3,0,2,0
+without intensity-weighted markers (-> distance),IXMtest_O16_s2_w1F6F6A3A1-99E4-4029-B734-022806CF6D42,115,2,13,11,8,0
+without intensity-weighted markers (-> distance),IXMtest_P01_s3_w1A7DC2612-9C11-4656-B100-102AF8FE8B43,62,1,3,2,1,0
+without intensity-weighted markers (-> distance),IXMtest_P15_s3_w10F5E9699-743C-4177-93CE-27CFD65A925E,94,3,11,8,7,0
+without intensity-weighted markers (-> distance),IXMtest_P21_s5_w1ACEBEE91-BAFA-49E6-9D97-D07197400A15,93,6,10,4,5,0
+without distance-map smoothing,IXMtest_A02_s1_w1051DAA7C-7042-435F-99F0-1E847D9B42CB,94,6,16,10,9,1
+without distance-map smoothing,IXMtest_B04_s4_w1F6AEFA0F-AF87-4B3B-A334-698647CFE043,94,3,10,7,6,1
+without distance-map smoothing,IXMtest_B12_s2_w19F7E0279-D087-4B5E-9899-61971C29CB78,106,6,14,8,7,1
+without distance-map smoothing,IXMtest_B17_s7_w1215A0A98-4A76-4846-B54A-F7C1EAF84E02,101,4,5,1,4,0
+without distance-map smoothing,IXMtest_B19_s7_w1E43B84DB-39E2-4BFB-8CB4-554B32098C75,85,6,8,2,5,2
+without distance-map smoothing,IXMtest_B24_s9_w18C4FE0DD-12CA-4711-9722-3E3105D1E691,34,4,9,5,6,0
+without distance-map smoothing,IXMtest_C18_s1_w11C16FC59-2E29-496A-803A-89581FDF538A,120,6,22,16,8,2
+without distance-map smoothing,IXMtest_D02_s8_w1AC6783DF-ED35-4818-8091-E6D02AF4BFBD,90,8,23,15,12,1
+without distance-map smoothing,IXMtest_D07_s4_w16CF58D03-0B05-41FE-AE73-7298887DEBB1,104,11,27,16,14,2
+without distance-map smoothing,IXMtest_D19_s6_w1EB1F11AE-4FB6-481F-94D9-40246870F0CB,142,3,10,7,3,2
+without distance-map smoothing,IXMtest_E06_s3_w1701573EB-CE9A-4D76-8668-0416996E1DCD,47,2,9,7,4,1
+without distance-map smoothing,IXMtest_E12_s9_w1A811DEC0-ADD9-411A-B5D5-A654C70F253D,122,2,6,4,2,0
+without distance-map smoothing,IXMtest_F08_s1_w144C3056F-C4DD-4D39-A40F-4F4576A6DBD8,176,12,23,11,5,5
+without distance-map smoothing,IXMtest_F12_s5_w17F3E9DFC-6705-40A9-B5FE-C60261D73052,118,4,20,16,10,0
+without distance-map smoothing,IXMtest_F22_s6_w1F4C7ADE4-B68D-4D30-A063-722B87AA2DA1,128,9,24,15,7,0
+without distance-map smoothing,IXMtest_G10_s3_w1C1257E17-1DBA-4619-B06E-D6DBB8A53088,116,5,24,19,15,1
+without distance-map smoothing,IXMtest_G12_s6_w16850371E-A405-4D73-9816-F5F68F885D38,135,9,21,12,5,3
+without distance-map smoothing,IXMtest_G13_s9_w19606195E-12B4-46FF-9B83-1F7FE11B3AFB,66,3,7,4,5,0
+without distance-map smoothing,IXMtest_G18_s9_w17F495AF2-03D2-4683-BD37-56887F4A3A84,95,4,9,5,5,1
+without distance-map smoothing,IXMtest_G22_s3_w157F2847B-C953-410E-8F60-956A6023AED4,133,4,13,9,4,1
+without distance-map smoothing,IXMtest_G22_s5_w1CE8AEFCD-7739-4D60-B112-9D2D73EE05E5,127,4,11,7,2,2
+without distance-map smoothing,IXMtest_H11_s6_w19DF4E879-8DE4-45D6-840B-305BDDB27076,112,8,15,7,7,4
+without distance-map smoothing,IXMtest_I01_s4_w1218CC565-C87E-4390-936A-4D3E51BC10DB,64,5,5,0,4,0
+without distance-map smoothing,IXMtest_I04_s9_w16A5CC270-8B92-42EE-AA4A-855776F7D46B,116,8,47,39,6,1
+without distance-map smoothing,IXMtest_I07_s4_w1F156255A-3842-46FB-ABF2-9D041E523F86,99,9,19,10,9,2
+without distance-map smoothing,IXMtest_I08_s2_w11996D679-5D76-4FB8-A681-2014A8999EC8,97,3,8,5,3,0
+without distance-map smoothing,IXMtest_I11_s6_w1B2DC04C7-2D7D-45C6-9DC2-66D8605FBE63,67,0,3,3,3,0
+without distance-map smoothing,IXMtest_I16_s9_w1582FD22A-5270-4FDC-868F-5F75808E2321,106,2,17,15,7,0
+without distance-map smoothing,IXMtest_I18_s3_w1544C8B7A-E092-4F9D-B8D3-C489638D770F,138,7,22,15,8,3
+without distance-map smoothing,IXMtest_J02_s8_w1D9C198F9-ECF0-4EF7-848D-AC7782CD3C28,103,4,5,1,4,3
+without distance-map smoothing,IXMtest_J08_s2_w1C146DB1C-05B3-49EF-9C62-1185FD9897AC,154,10,21,11,8,4
+without distance-map smoothing,IXMtest_J20_s1_w1EEE65E52-7AD8-47C7-A286-6E84C5D77953,131,6,11,5,5,3
+without distance-map smoothing,IXMtest_K12_s1_w193D6C057-1AA9-4E2F-86EA-2E71961BE68B,81,0,5,5,3,0
+without distance-map smoothing,IXMtest_K12_s7_w12A7857A5-3C92-4A08-8E81-2CA8A99F67AE,151,33,80,47,6,8
+without distance-map smoothing,IXMtest_L03_s2_w1AC4550E2-F824-4A58-9CC5-952AD9ECE76A,114,3,5,2,2,1
+without distance-map smoothing,IXMtest_L05_s2_w1B9C6FAC9-9D48-4184-8D9B-ABFC3BEC1125,134,5,14,9,6,2
+without distance-map smoothing,IXMtest_L10_s6_w12D12D64C-2639-4CA8-9BB4-99F92C9B7068,0,0,0,0,0,0
+without distance-map smoothing,IXMtest_L11_s4_w13C057BB5-9CFB-471F-84B5-72F80654CF81,141,12,28,16,8,3
+without distance-map smoothing,IXMtest_L14_s5_w14B42C89E-7650-44AC-9D7B-50BE61EA307E,140,6,20,14,7,2
+without distance-map smoothing,IXMtest_M20_s3_w15C73A7C7-F81B-4583-AB8F-0A64336AF070,54,3,9,6,3,1
+without distance-map smoothing,IXMtest_M23_s8_w118BC311D-A998-4161-8256-22839B2421F2,154,3,8,5,5,0
+without distance-map smoothing,IXMtest_N12_s7_w166EF3FAB-EA33-4B28-91E3-034A1654BAAE,173,8,29,21,5,3
+without distance-map smoothing,IXMtest_N18_s2_w1CC5ED51D-86C5-437D-8EDD-E56E4C949B3B,116,9,12,3,3,3
+without distance-map smoothing,IXMtest_O09_s2_w133C7EDCE-1C7C-41A6-9E52-7AD499E7CDC8,69,3,10,7,5,1
+without distance-map smoothing,IXMtest_O10_s8_w18F4DB020-BFB7-4F13-B99C-C39F8E54F85D,17,2,3,1,1,0
+without distance-map smoothing,IXMtest_O13_s3_w12D9C1C9C-C582-4080-B9BE-4807FA3E0843,22,3,2,1,1,0
+without distance-map smoothing,IXMtest_O16_s2_w1F6F6A3A1-99E4-4029-B734-022806CF6D42,118,1,10,9,7,0
+without distance-map smoothing,IXMtest_P01_s3_w1A7DC2612-9C11-4656-B100-102AF8FE8B43,61,3,4,1,1,1
+without distance-map smoothing,IXMtest_P15_s3_w10F5E9699-743C-4177-93CE-27CFD65A925E,98,1,7,6,5,0
+without distance-map smoothing,IXMtest_P21_s5_w1ACEBEE91-BAFA-49E6-9D97-D07197400A15,96,6,7,1,3,1
+without watershed compactness,IXMtest_A02_s1_w1051DAA7C-7042-435F-99F0-1E847D9B42CB,96,4,14,10,9,0
+without watershed compactness,IXMtest_B04_s4_w1F6AEFA0F-AF87-4B3B-A334-698647CFE043,90,3,14,11,8,0
+without watershed compactness,IXMtest_B12_s2_w19F7E0279-D087-4B5E-9899-61971C29CB78,106,6,14,8,7,0
+without watershed compactness,IXMtest_B17_s7_w1215A0A98-4A76-4846-B54A-F7C1EAF84E02,99,3,7,4,6,0
+without watershed compactness,IXMtest_B19_s7_w1E43B84DB-39E2-4BFB-8CB4-554B32098C75,84,3,9,6,5,1
+without watershed compactness,IXMtest_B24_s9_w18C4FE0DD-12CA-4711-9722-3E3105D1E691,34,4,9,5,6,0
+without watershed compactness,IXMtest_C18_s1_w11C16FC59-2E29-496A-803A-89581FDF538A,117,7,25,18,9,0
+without watershed compactness,IXMtest_D02_s8_w1AC6783DF-ED35-4818-8091-E6D02AF4BFBD,88,5,25,20,13,0
+without watershed compactness,IXMtest_D07_s4_w16CF58D03-0B05-41FE-AE73-7298887DEBB1,104,10,27,17,16,0
+without watershed compactness,IXMtest_D19_s6_w1EB1F11AE-4FB6-481F-94D9-40246870F0CB,142,2,10,8,3,1
+without watershed compactness,IXMtest_E06_s3_w1701573EB-CE9A-4D76-8668-0416996E1DCD,43,3,13,10,6,0
+without watershed compactness,IXMtest_E12_s9_w1A811DEC0-ADD9-411A-B5D5-A654C70F253D,122,2,6,4,2,0
+without watershed compactness,IXMtest_F08_s1_w144C3056F-C4DD-4D39-A40F-4F4576A6DBD8,177,6,22,16,7,1
+without watershed compactness,IXMtest_F12_s5_w17F3E9DFC-6705-40A9-B5FE-C60261D73052,117,4,21,17,10,0
+without watershed compactness,IXMtest_F22_s6_w1F4C7ADE4-B68D-4D30-A063-722B87AA2DA1,128,6,24,18,8,0
+without watershed compactness,IXMtest_G10_s3_w1C1257E17-1DBA-4619-B06E-D6DBB8A53088,109,6,31,25,19,0
+without watershed compactness,IXMtest_G12_s6_w16850371E-A405-4D73-9816-F5F68F885D38,135,3,21,18,7,1
+without watershed compactness,IXMtest_G13_s9_w19606195E-12B4-46FF-9B83-1F7FE11B3AFB,65,2,8,6,6,0
+without watershed compactness,IXMtest_G18_s9_w17F495AF2-03D2-4683-BD37-56887F4A3A84,96,2,8,6,5,0
+without watershed compactness,IXMtest_G22_s3_w157F2847B-C953-410E-8F60-956A6023AED4,132,2,14,12,5,0
+without watershed compactness,IXMtest_G22_s5_w1CE8AEFCD-7739-4D60-B112-9D2D73EE05E5,127,4,11,7,3,1
+without watershed compactness,IXMtest_H11_s6_w19DF4E879-8DE4-45D6-840B-305BDDB27076,108,7,19,12,8,2
+without watershed compactness,IXMtest_I01_s4_w1218CC565-C87E-4390-936A-4D3E51BC10DB,64,3,5,2,4,0
+without watershed compactness,IXMtest_I04_s9_w16A5CC270-8B92-42EE-AA4A-855776F7D46B,114,7,49,42,9,0
+without watershed compactness,IXMtest_I07_s4_w1F156255A-3842-46FB-ABF2-9D041E523F86,100,2,18,16,10,0
+without watershed compactness,IXMtest_I08_s2_w11996D679-5D76-4FB8-A681-2014A8999EC8,98,3,7,4,3,0
+without watershed compactness,IXMtest_I11_s6_w1B2DC04C7-2D7D-45C6-9DC2-66D8605FBE63,66,0,4,4,3,0
+without watershed compactness,IXMtest_I16_s9_w1582FD22A-5270-4FDC-868F-5F75808E2321,106,2,17,15,8,0
+without watershed compactness,IXMtest_I18_s3_w1544C8B7A-E092-4F9D-B8D3-C489638D770F,138,5,22,17,9,0
+without watershed compactness,IXMtest_J02_s8_w1D9C198F9-ECF0-4EF7-848D-AC7782CD3C28,103,1,5,4,4,1
+without watershed compactness,IXMtest_J08_s2_w1C146DB1C-05B3-49EF-9C62-1185FD9897AC,152,8,23,15,13,2
+without watershed compactness,IXMtest_J20_s1_w1EEE65E52-7AD8-47C7-A286-6E84C5D77953,132,3,10,7,6,2
+without watershed compactness,IXMtest_K12_s1_w193D6C057-1AA9-4E2F-86EA-2E71961BE68B,77,2,9,7,5,0
+without watershed compactness,IXMtest_K12_s7_w12A7857A5-3C92-4A08-8E81-2CA8A99F67AE,152,21,79,58,6,3
+without watershed compactness,IXMtest_L03_s2_w1AC4550E2-F824-4A58-9CC5-952AD9ECE76A,115,1,4,3,2,0
+without watershed compactness,IXMtest_L05_s2_w1B9C6FAC9-9D48-4184-8D9B-ABFC3BEC1125,133,3,15,12,8,0
+without watershed compactness,IXMtest_L10_s6_w12D12D64C-2639-4CA8-9BB4-99F92C9B7068,0,0,0,0,0,0
+without watershed compactness,IXMtest_L11_s4_w13C057BB5-9CFB-471F-84B5-72F80654CF81,139,7,30,23,11,1
+without watershed compactness,IXMtest_L14_s5_w14B42C89E-7650-44AC-9D7B-50BE61EA307E,140,4,20,16,8,0
+without watershed compactness,IXMtest_M20_s3_w15C73A7C7-F81B-4583-AB8F-0A64336AF070,52,1,11,10,6,0
+without watershed compactness,IXMtest_M23_s8_w118BC311D-A998-4161-8256-22839B2421F2,151,4,11,7,7,0
+without watershed compactness,IXMtest_N12_s7_w166EF3FAB-EA33-4B28-91E3-034A1654BAAE,169,6,33,27,6,2
+without watershed compactness,IXMtest_N18_s2_w1CC5ED51D-86C5-437D-8EDD-E56E4C949B3B,113,6,15,9,4,2
+without watershed compactness,IXMtest_O09_s2_w133C7EDCE-1C7C-41A6-9E52-7AD499E7CDC8,69,1,10,9,6,0
+without watershed compactness,IXMtest_O10_s8_w18F4DB020-BFB7-4F13-B99C-C39F8E54F85D,17,2,3,1,1,0
+without watershed compactness,IXMtest_O13_s3_w12D9C1C9C-C582-4080-B9BE-4807FA3E0843,22,3,2,1,1,0
+without watershed compactness,IXMtest_O16_s2_w1F6F6A3A1-99E4-4029-B734-022806CF6D42,117,1,11,10,7,0
+without watershed compactness,IXMtest_P01_s3_w1A7DC2612-9C11-4656-B100-102AF8FE8B43,62,1,3,2,1,0
+without watershed compactness,IXMtest_P15_s3_w10F5E9699-743C-4177-93CE-27CFD65A925E,96,2,9,7,6,0
+without watershed compactness,IXMtest_P21_s5_w1ACEBEE91-BAFA-49E6-9D97-D07197400A15,93,5,10,5,5,0
+without minimum size filter,IXMtest_A02_s1_w1051DAA7C-7042-435F-99F0-1E847D9B42CB,94,6,16,10,9,0
+without minimum size filter,IXMtest_B04_s4_w1F6AEFA0F-AF87-4B3B-A334-698647CFE043,90,3,14,11,8,0
+without minimum size filter,IXMtest_B12_s2_w19F7E0279-D087-4B5E-9899-61971C29CB78,106,6,14,8,7,1
+without minimum size filter,IXMtest_B17_s7_w1215A0A98-4A76-4846-B54A-F7C1EAF84E02,97,3,9,6,5,0
+without minimum size filter,IXMtest_B19_s7_w1E43B84DB-39E2-4BFB-8CB4-554B32098C75,83,4,10,6,5,1
+without minimum size filter,IXMtest_B24_s9_w18C4FE0DD-12CA-4711-9722-3E3105D1E691,34,4,9,5,6,0
+without minimum size filter,IXMtest_C18_s1_w11C16FC59-2E29-496A-803A-89581FDF538A,118,4,24,20,9,0
+without minimum size filter,IXMtest_D02_s8_w1AC6783DF-ED35-4818-8091-E6D02AF4BFBD,88,5,25,20,13,0
+without minimum size filter,IXMtest_D07_s4_w16CF58D03-0B05-41FE-AE73-7298887DEBB1,102,10,29,19,15,0
+without minimum size filter,IXMtest_D19_s6_w1EB1F11AE-4FB6-481F-94D9-40246870F0CB,141,2,11,9,3,0
+without minimum size filter,IXMtest_E06_s3_w1701573EB-CE9A-4D76-8668-0416996E1DCD,42,3,14,11,6,0
+without minimum size filter,IXMtest_E12_s9_w1A811DEC0-ADD9-411A-B5D5-A654C70F253D,122,2,6,4,2,0
+without minimum size filter,IXMtest_F08_s1_w144C3056F-C4DD-4D39-A40F-4F4576A6DBD8,177,5,22,17,7,0
+without minimum size filter,IXMtest_F12_s5_w17F3E9DFC-6705-40A9-B5FE-C60261D73052,117,4,21,17,10,0
+without minimum size filter,IXMtest_F22_s6_w1F4C7ADE4-B68D-4D30-A063-722B87AA2DA1,126,6,26,20,8,0
+without minimum size filter,IXMtest_G10_s3_w1C1257E17-1DBA-4619-B06E-D6DBB8A53088,110,3,30,27,18,0
+without minimum size filter,IXMtest_G12_s6_w16850371E-A405-4D73-9816-F5F68F885D38,134,3,22,19,7,1
+without minimum size filter,IXMtest_G13_s9_w19606195E-12B4-46FF-9B83-1F7FE11B3AFB,63,3,10,7,6,0
+without minimum size filter,IXMtest_G18_s9_w17F495AF2-03D2-4683-BD37-56887F4A3A84,96,2,8,6,5,0
+without minimum size filter,IXMtest_G22_s3_w157F2847B-C953-410E-8F60-956A6023AED4,132,2,14,12,5,0
+without minimum size filter,IXMtest_G22_s5_w1CE8AEFCD-7739-4D60-B112-9D2D73EE05E5,127,2,11,9,3,1
+without minimum size filter,IXMtest_H11_s6_w19DF4E879-8DE4-45D6-840B-305BDDB27076,107,7,20,13,8,2
+without minimum size filter,IXMtest_I01_s4_w1218CC565-C87E-4390-936A-4D3E51BC10DB,64,3,5,2,4,0
+without minimum size filter,IXMtest_I04_s9_w16A5CC270-8B92-42EE-AA4A-855776F7D46B,112,6,51,45,8,0
+without minimum size filter,IXMtest_I07_s4_w1F156255A-3842-46FB-ABF2-9D041E523F86,100,3,18,15,10,0
+without minimum size filter,IXMtest_I08_s2_w11996D679-5D76-4FB8-A681-2014A8999EC8,97,4,8,4,3,0
+without minimum size filter,IXMtest_I11_s6_w1B2DC04C7-2D7D-45C6-9DC2-66D8605FBE63,66,0,4,4,3,0
+without minimum size filter,IXMtest_I16_s9_w1582FD22A-5270-4FDC-868F-5F75808E2321,103,2,20,18,8,0
+without minimum size filter,IXMtest_I18_s3_w1544C8B7A-E092-4F9D-B8D3-C489638D770F,139,4,21,17,9,1
+without minimum size filter,IXMtest_J02_s8_w1D9C198F9-ECF0-4EF7-848D-AC7782CD3C28,103,1,5,4,4,1
+without minimum size filter,IXMtest_J08_s2_w1C146DB1C-05B3-49EF-9C62-1185FD9897AC,150,7,25,18,13,1
+without minimum size filter,IXMtest_J20_s1_w1EEE65E52-7AD8-47C7-A286-6E84C5D77953,131,4,11,7,6,2
+without minimum size filter,IXMtest_K12_s1_w193D6C057-1AA9-4E2F-86EA-2E71961BE68B,77,2,9,7,5,0
+without minimum size filter,IXMtest_K12_s7_w12A7857A5-3C92-4A08-8E81-2CA8A99F67AE,146,21,85,64,6,2
+without minimum size filter,IXMtest_L03_s2_w1AC4550E2-F824-4A58-9CC5-952AD9ECE76A,115,1,4,3,2,0
+without minimum size filter,IXMtest_L05_s2_w1B9C6FAC9-9D48-4184-8D9B-ABFC3BEC1125,133,3,15,12,8,0
+without minimum size filter,IXMtest_L10_s6_w12D12D64C-2639-4CA8-9BB4-99F92C9B7068,0,0,0,0,0,0
+without minimum size filter,IXMtest_L11_s4_w13C057BB5-9CFB-471F-84B5-72F80654CF81,138,6,31,25,11,1
+without minimum size filter,IXMtest_L14_s5_w14B42C89E-7650-44AC-9D7B-50BE61EA307E,139,4,21,17,8,0
+without minimum size filter,IXMtest_M20_s3_w15C73A7C7-F81B-4583-AB8F-0A64336AF070,52,1,11,10,6,0
+without minimum size filter,IXMtest_M23_s8_w118BC311D-A998-4161-8256-22839B2421F2,152,3,10,7,7,0
+without minimum size filter,IXMtest_N12_s7_w166EF3FAB-EA33-4B28-91E3-034A1654BAAE,168,6,34,28,6,2
+without minimum size filter,IXMtest_N18_s2_w1CC5ED51D-86C5-437D-8EDD-E56E4C949B3B,112,6,16,10,4,2
+without minimum size filter,IXMtest_O09_s2_w133C7EDCE-1C7C-41A6-9E52-7AD499E7CDC8,69,1,10,9,6,0
+without minimum size filter,IXMtest_O10_s8_w18F4DB020-BFB7-4F13-B99C-C39F8E54F85D,17,2,3,1,1,0
+without minimum size filter,IXMtest_O13_s3_w12D9C1C9C-C582-4080-B9BE-4807FA3E0843,22,3,2,1,1,0
+without minimum size filter,IXMtest_O16_s2_w1F6F6A3A1-99E4-4029-B734-022806CF6D42,117,1,11,10,7,0
+without minimum size filter,IXMtest_P01_s3_w1A7DC2612-9C11-4656-B100-102AF8FE8B43,62,1,3,2,1,0
+without minimum size filter,IXMtest_P15_s3_w10F5E9699-743C-4177-93CE-27CFD65A925E,96,2,9,7,6,0
+without minimum size filter,IXMtest_P21_s5_w1ACEBEE91-BAFA-49E6-9D97-D07197400A15,93,5,10,5,5,0
+without solidity filter,IXMtest_A02_s1_w1051DAA7C-7042-435F-99F0-1E847D9B42CB,95,5,15,10,9,0
+without solidity filter,IXMtest_B04_s4_w1F6AEFA0F-AF87-4B3B-A334-698647CFE043,90,3,14,11,8,0
+without solidity filter,IXMtest_B12_s2_w19F7E0279-D087-4B5E-9899-61971C29CB78,106,6,14,8,7,1
+without solidity filter,IXMtest_B17_s7_w1215A0A98-4A76-4846-B54A-F7C1EAF84E02,98,4,8,4,6,0
+without solidity filter,IXMtest_B19_s7_w1E43B84DB-39E2-4BFB-8CB4-554B32098C75,83,4,10,6,5,1
+without solidity filter,IXMtest_B24_s9_w18C4FE0DD-12CA-4711-9722-3E3105D1E691,34,4,9,5,6,0
+without solidity filter,IXMtest_C18_s1_w11C16FC59-2E29-496A-803A-89581FDF538A,120,4,22,18,9,0
+without solidity filter,IXMtest_D02_s8_w1AC6783DF-ED35-4818-8091-E6D02AF4BFBD,88,5,25,20,13,0
+without solidity filter,IXMtest_D07_s4_w16CF58D03-0B05-41FE-AE73-7298887DEBB1,104,10,27,17,15,0
+without solidity filter,IXMtest_D19_s6_w1EB1F11AE-4FB6-481F-94D9-40246870F0CB,141,3,11,8,3,1
+without solidity filter,IXMtest_E06_s3_w1701573EB-CE9A-4D76-8668-0416996E1DCD,43,3,13,10,6,0
+without solidity filter,IXMtest_E12_s9_w1A811DEC0-ADD9-411A-B5D5-A654C70F253D,123,2,5,3,2,0
+without solidity filter,IXMtest_F08_s1_w144C3056F-C4DD-4D39-A40F-4F4576A6DBD8,178,10,21,11,7,1
+without solidity filter,IXMtest_F12_s5_w17F3E9DFC-6705-40A9-B5FE-C60261D73052,117,4,21,17,10,0
+without solidity filter,IXMtest_F22_s6_w1F4C7ADE4-B68D-4D30-A063-722B87AA2DA1,129,6,23,17,9,0
+without solidity filter,IXMtest_G10_s3_w1C1257E17-1DBA-4619-B06E-D6DBB8A53088,111,4,29,25,19,0
+without solidity filter,IXMtest_G12_s6_w16850371E-A405-4D73-9816-F5F68F885D38,136,4,20,16,7,1
+without solidity filter,IXMtest_G13_s9_w19606195E-12B4-46FF-9B83-1F7FE11B3AFB,63,4,10,6,6,0
+without solidity filter,IXMtest_G18_s9_w17F495AF2-03D2-4683-BD37-56887F4A3A84,96,2,8,6,5,0
+without solidity filter,IXMtest_G22_s3_w157F2847B-C953-410E-8F60-956A6023AED4,133,2,13,11,6,0
+without solidity filter,IXMtest_G22_s5_w1CE8AEFCD-7739-4D60-B112-9D2D73EE05E5,128,3,10,7,3,1
+without solidity filter,IXMtest_H11_s6_w19DF4E879-8DE4-45D6-840B-305BDDB27076,107,8,20,12,8,2
+without solidity filter,IXMtest_I01_s4_w1218CC565-C87E-4390-936A-4D3E51BC10DB,64,3,5,2,4,0
+without solidity filter,IXMtest_I04_s9_w16A5CC270-8B92-42EE-AA4A-855776F7D46B,115,7,48,41,10,0
+without solidity filter,IXMtest_I07_s4_w1F156255A-3842-46FB-ABF2-9D041E523F86,100,2,18,16,10,0
+without solidity filter,IXMtest_I08_s2_w11996D679-5D76-4FB8-A681-2014A8999EC8,98,3,7,4,3,0
+without solidity filter,IXMtest_I11_s6_w1B2DC04C7-2D7D-45C6-9DC2-66D8605FBE63,66,0,4,4,3,0
+without solidity filter,IXMtest_I16_s9_w1582FD22A-5270-4FDC-868F-5F75808E2321,106,2,17,15,8,0
+without solidity filter,IXMtest_I18_s3_w1544C8B7A-E092-4F9D-B8D3-C489638D770F,139,5,21,16,9,1
+without solidity filter,IXMtest_J02_s8_w1D9C198F9-ECF0-4EF7-848D-AC7782CD3C28,103,1,5,4,4,1
+without solidity filter,IXMtest_J08_s2_w1C146DB1C-05B3-49EF-9C62-1185FD9897AC,152,9,23,14,13,2
+without solidity filter,IXMtest_J20_s1_w1EEE65E52-7AD8-47C7-A286-6E84C5D77953,131,4,11,7,6,2
+without solidity filter,IXMtest_K12_s1_w193D6C057-1AA9-4E2F-86EA-2E71961BE68B,78,2,8,6,5,0
+without solidity filter,IXMtest_K12_s7_w12A7857A5-3C92-4A08-8E81-2CA8A99F67AE,160,37,71,34,7,3
+without solidity filter,IXMtest_L03_s2_w1AC4550E2-F824-4A58-9CC5-952AD9ECE76A,115,1,4,3,2,0
+without solidity filter,IXMtest_L05_s2_w1B9C6FAC9-9D48-4184-8D9B-ABFC3BEC1125,133,3,15,12,8,0
+without solidity filter,IXMtest_L10_s6_w12D12D64C-2639-4CA8-9BB4-99F92C9B7068,0,0,0,0,0,0
+without solidity filter,IXMtest_L11_s4_w13C057BB5-9CFB-471F-84B5-72F80654CF81,142,7,27,20,12,1
+without solidity filter,IXMtest_L14_s5_w14B42C89E-7650-44AC-9D7B-50BE61EA307E,140,4,20,16,8,0
+without solidity filter,IXMtest_M20_s3_w15C73A7C7-F81B-4583-AB8F-0A64336AF070,52,1,11,10,6,0
+without solidity filter,IXMtest_M23_s8_w118BC311D-A998-4161-8256-22839B2421F2,152,3,10,7,7,0
+without solidity filter,IXMtest_N12_s7_w166EF3FAB-EA33-4B28-91E3-034A1654BAAE,172,8,30,22,8,2
+without solidity filter,IXMtest_N18_s2_w1CC5ED51D-86C5-437D-8EDD-E56E4C949B3B,113,7,15,8,4,2
+without solidity filter,IXMtest_O09_s2_w133C7EDCE-1C7C-41A6-9E52-7AD499E7CDC8,69,1,10,9,6,0
+without solidity filter,IXMtest_O10_s8_w18F4DB020-BFB7-4F13-B99C-C39F8E54F85D,17,2,3,1,1,0
+without solidity filter,IXMtest_O13_s3_w12D9C1C9C-C582-4080-B9BE-4807FA3E0843,22,3,2,1,1,0
+without solidity filter,IXMtest_O16_s2_w1F6F6A3A1-99E4-4029-B734-022806CF6D42,117,1,11,10,7,0
+without solidity filter,IXMtest_P01_s3_w1A7DC2612-9C11-4656-B100-102AF8FE8B43,62,1,3,2,1,0
+without solidity filter,IXMtest_P15_s3_w10F5E9699-743C-4177-93CE-27CFD65A925E,96,2,9,7,6,0
+without solidity filter,IXMtest_P21_s5_w1ACEBEE91-BAFA-49E6-9D97-D07197400A15,93,5,10,5,5,0

@@ -1,0 +1,142 @@
+{
+  "run_id": "20261128-161608_B_watershed_validation_43888450",
+  "dataset": "BBBC039v1 (images.zip sha256 6f30a5d4)",
+  "split": "validation",
+  "algorithm": "B_watershed",
+  "algorithm_version": "1.0.0",
+  "config_file": "configs/algorithm_b.yaml",
+  "config_sha256": "4388845049a1473c09f9a9319c5b288d4fdebc71bbe3a64c5d66b71a0c84a2a5",
+  "params": {},
+  "seed": 0,
+  "matching": "one-to-one Hungarian on IoU, TP if IoU >= 0.5",
+  "primary": {
+    "n_images": 50,
+    "n_gt_objects": 5896,
+    "n_pred_objects": 5027,
+    "tp": 4804,
+    "fp": 223,
+    "fn": 1092,
+    "precision": 0.9556395464491745,
+    "recall": 0.8147896879240163,
+    "f1": 0.8796118282523117,
+    "mean_matched_iou_object_weighted": 0.897456504379276,
+    "fg_dice_image_mean": 0.92717064038203,
+    "fg_dice_n_defined_images": 49,
+    "fg_iou_image_mean": 0.8801850154825732,
+    "fg_iou_n_defined_images": 49,
+    "fg_precision_image_mean": 0.960985301554204,
+    "fg_precision_n_defined_images": 49,
+    "fg_recall_image_mean": 0.8966125084580451,
+    "fg_recall_n_defined_images": 49,
+    "f1_image_mean": 0.8759069884210346,
+    "f1_n_defined_images": 49,
+    "f1_mean_over_iou_0.50_0.95": 0.744136226311453,
+    "n_split_gt": 10,
+    "n_merge_pred": 302,
+    "n_gt_in_merges": 674,
+    "count_mae": 17.38,
+    "count_rmse": 27.438294407634015,
+    "count_bias": -17.38,
+    "count_mape_pct": 13.904411201068687,
+    "count_mape_n_images": 49,
+    "count_mape_n_excluded_zero_gt": 1,
+    "count_pearson_r": 0.8885561214613443,
+    "ci95": {
+      "precision": [
+        0.9480229718256686,
+        0.9630455179366091
+      ],
+      "recall": [
+        0.7652987757200226,
+        0.8505540034742558
+      ],
+      "f1": [
+        0.8490461968157207,
+        0.9021000033620226
+      ],
+      "fg_dice_image_mean": [
+        0.8867287115760464,
+        0.9487030617965858
+      ],
+      "count_mae": [
+        12.64,
+        24.080499999999997
+      ],
+      "count_bias": [
+        -24.080499999999997,
+        -12.64
+      ]
+    },
+    "ci_method": "percentile bootstrap over images, n_boot=2000, seed=0"
+  },
+  "sensitivity_gt_min_area_30px": {
+    "n_images": 50,
+    "n_gt_objects": 5616,
+    "n_pred_objects": 5024,
+    "tp": 4801,
+    "fp": 223,
+    "fn": 815,
+    "precision": 0.9556130573248408,
+    "recall": 0.8548789173789174,
+    "f1": 0.9024436090225564,
+    "mean_matched_iou_object_weighted": 0.8975725911114417,
+    "fg_dice_image_mean": 0.9276958247727795,
+    "fg_dice_n_defined_images": 49,
+    "fg_iou_image_mean": 0.8811276134429108,
+    "fg_iou_n_defined_images": 49,
+    "fg_precision_image_mean": 0.960979135791301,
+    "fg_precision_n_defined_images": 49,
+    "fg_recall_image_mean": 0.8975955496666211,
+    "fg_recall_n_defined_images": 49,
+    "f1_image_mean": 0.898500223100436,
+    "f1_n_defined_images": 49,
+    "f1_mean_over_iou_0.50_0.95": 0.7636654135338345,
+    "n_split_gt": 10,
+    "n_merge_pred": 278,
+    "n_gt_in_merges": 605,
+    "count_mae": 11.84,
+    "count_rmse": 23.483611306611255,
+    "count_bias": -11.84,
+    "count_mape_pct": 9.674058436379926,
+    "count_mape_n_images": 49,
+    "count_mape_n_excluded_zero_gt": 1,
+    "count_pearson_r": 0.8902895634631625,
+    "ci95": {
+      "precision": [
+        0.9480017445299271,
+        0.9630453383206122
+      ],
+      "recall": [
+        0.8033395513369807,
+        0.8901566527289813
+      ],
+      "f1": [
+        0.8718747982565045,
+        0.9237389079730114
+      ],
+      "fg_dice_image_mean": [
+        0.8873152679594081,
+        0.9492028216326344
+      ],
+      "count_mae": [
+        7.74,
+        18.2805
+      ],
+      "count_bias": [
+        -18.2805,
+        -7.74
+      ]
+    },
+    "ci_method": "percentile bootstrap over images, n_boot=2000, seed=0"
+  },
+  "timing": {
+    "warmup": "1 untimed call on first image",
+    "algo_s_per_image_mean": 0.5613107179966755,
+    "algo_s_per_image_median": 0.5726998999598436,
+    "workflow_s_per_image_mean": 1.8269471900002099,
+    "total_batch_s_incl_metrics": 91.3702961000381,
+    "images_per_s_algo_only": 1.781544460025655,
+    "peak_python_memory_mb_tracemalloc": 47.512714,
+    "note": "single run; repeated-run timing benchmark is a Phase 3 task"
+  }
+}

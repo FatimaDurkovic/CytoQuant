@@ -1,0 +1,4 @@
+# FROZEN 2026-11-28 before any test-split evaluation. Source: configs/algorithm_b.yaml (sha256 4388845049a1).
+# Do not edit. Any change must be a new, separately labelled config and run.
+algorithm: B
+params: {}

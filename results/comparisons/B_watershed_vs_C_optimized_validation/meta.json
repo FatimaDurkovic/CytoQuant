@@ -1,0 +1,10 @@
+{
+  "baseline_run": "20261128-161608_B_watershed_validation_43888450",
+  "improved_run": "20261128-161803_C_optimized_validation_33351311",
+  "split": "validation",
+  "n_images": 50,
+  "n_gt_objects": 5896,
+  "analysis": "primary (unmodified GT)",
+  "ci": "paired percentile bootstrap over images, n=2000, seed=0",
+  "timing_caveat": "single-run timings from the benchmark runner; see Phase 3 timing benchmark"
+}

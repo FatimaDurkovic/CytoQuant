@@ -1,0 +1,26 @@
+{
+  "objective": "micro F1 @ IoU 0.5, training split, primary GT",
+  "seed": 0,
+  "n_trials": 61,
+  "best_trial": 9,
+  "best_f1_training": 0.905602117335686,
+  "trial0_B_defaults_f1_training": 0.8854348117379071,
+  "params": {
+    "illum_sigma": 0,
+    "tophat_radius": 40,
+    "median_size": 0,
+    "sigma": 0.0,
+    "clahe": false,
+    "threshold": "otsu_log",
+    "clip_percentile": 99.5,
+    "noise_k": 8.0,
+    "min_size": 20,
+    "marker_source": "combined",
+    "intensity_weight": 0.25,
+    "dist_sigma": 2.0,
+    "h": 1.0,
+    "compactness": 0.1,
+    "max_size": 0,
+    "min_solidity": 0.8
+  }
+}

@@ -1,0 +1,20 @@
+# Algorithm C: parameters selected by scripts/tune_algorithm_c.py on the TRAINING split
+# tuning run: results/tuning_C_20261128-152158 (best trial 9 of 61, training F1 0.9056)
+algorithm: C
+params:
+  illum_sigma: 0
+  tophat_radius: 40
+  median_size: 0
+  sigma: 0.0
+  clahe: false
+  threshold: otsu_log
+  clip_percentile: 99.5
+  noise_k: 8.0
+  min_size: 20
+  marker_source: combined
+  intensity_weight: 0.25
+  dist_sigma: 2.0
+  h: 1.0
+  compactness: 0.1
+  max_size: 0
+  min_solidity: 0.8
