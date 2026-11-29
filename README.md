@@ -7,6 +7,8 @@ algorithms against manually annotated ground truth with a pre-specified, reprodu
 protocol. It was built as an undergraduate computational-biology project, with an emphasis on
 scientific defensibility rather than headline numbers.
 
+**Live website:** https://fatimadurkovic.github.io/CytoQuant/
+
 > **Not a medical device.** CytoQuant is research and educational software. It is not clinically
 > validated and must not be used for diagnosis or patient-care decisions.
 
