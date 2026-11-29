@@ -72,7 +72,7 @@ def main():
     # Trials are generated from the seed BEFORE resuming, so trial k is always the same configuration
     # and a resumed search is identical to an uninterrupted one.
     if a.resume:
-        out = Path(a.resume)
+        out = Path(a.resume).resolve()
         rows = pd.read_csv(out / "trials.csv").to_dict("records")
         done = {int(r["trial"]) for r in rows}
         for r in rows:  # sanity check: saved parameters must equal the regenerated ones

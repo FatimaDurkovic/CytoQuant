@@ -1,0 +1,61 @@
+{
+  "protocol": "CPU single process; 50 validation images preloaded; 1 warm-up; 5 repeats, per-image median; workflow = disk load + segmentation + morphology. GPU: none available (integrated AMD GPU, no CUDA), so CPU-vs-GPU comparison was not possible.",
+  "cpu_load_pct_before": 14.7,
+  "cpu_load_pct_after": 13.6,
+  "machine": "AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+  "environment": {
+    "python": "3.12.10",
+    "os": "Windows-11-10.0.26200-SP0",
+    "cpu": "AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+    "logical_cpus": 8,
+    "ram_gb": 7.8,
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "scikit-image": "0.26.0",
+      "opencv-python-headless": "5.1.0.95",
+      "pandas": "3.1.1",
+      "tifffile": "2026.11.26",
+      "imageio": "2.38.2"
+    },
+    "git_commit": "c72e9be9ed7cd1c45ec985bb710bd46fc95961b5",
+    "git_code_uncommitted_changes": true
+  },
+  "configs": [
+    "configs/frozen/A.yaml",
+    "configs/frozen/B.yaml",
+    "configs/frozen/C.yaml"
+  ],
+  "algorithms": {
+    "A_otsu_cc": {
+      "algo_s_per_image_mean": 0.008354491994250566,
+      "algo_s_per_image_median": 0.008233000000473112,
+      "algo_s_per_image_p95": 0.009058189927600324,
+      "batch_total_s_median_pass": 0.43622409948147833,
+      "images_per_s": 114.61998559784512,
+      "repeat_to_repeat_cv_pct": 4.606826150758185,
+      "workflow_s_per_image": 0.8628111120010726,
+      "peak_traced_memory_mb": 3.685272
+    },
+    "B_watershed": {
+      "algo_s_per_image_mean": 0.5128326520021074,
+      "algo_s_per_image_median": 0.5276540000340901,
+      "algo_s_per_image_p95": 0.6105984299967531,
+      "batch_total_s_median_pass": 25.830934399855323,
+      "images_per_s": 1.9356636204488231,
+      "repeat_to_repeat_cv_pct": 2.0164801035002853,
+      "workflow_s_per_image": 1.012373663999606,
+      "peak_traced_memory_mb": 42.09698
+    },
+    "C_optimized": {
+      "algo_s_per_image_mean": 0.979879292002879,
+      "algo_s_per_image_median": 1.0089265000424348,
+      "algo_s_per_image_p95": 1.2998057100048754,
+      "batch_total_s_median_pass": 49.8901465999661,
+      "images_per_s": 1.002201905737314,
+      "repeat_to_repeat_cv_pct": 2.5525646081264775,
+      "workflow_s_per_image": 1.5218741300003602,
+      "peak_traced_memory_mb": 50.194316
+    }
+  }
+}

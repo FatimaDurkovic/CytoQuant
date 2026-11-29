@@ -1,0 +1,67 @@
+{
+  "run_id": "20261128-163721_B_watershed_test_8eabf069",
+  "split": "test",
+  "n_images": 50,
+  "n_matched_pairs": 4803,
+  "n_pairs_excluded_border": 748,
+  "n_pairs_evaluated": 4055,
+  "units": "pixels (no calibration)",
+  "features": {
+    "area": {
+      "mean_abs_error": 64.03353884093711,
+      "mean_signed_error": -20.98545006165228,
+      "median_abs_pct_error": 6.166666666666667,
+      "mean_abs_pct_error": 9.410751586293632,
+      "pearson_r": 0.8809563542275365,
+      "gt_median": 682.0
+    },
+    "perimeter": {
+      "mean_abs_error": 4.783195933510969,
+      "mean_signed_error": -0.804807400363983,
+      "median_abs_pct_error": 3.0083950866682962,
+      "mean_abs_pct_error": 4.775059021923484,
+      "pearson_r": 0.8677992154482992,
+      "gt_median": 100.9116882454314
+    },
+    "equivalent_diameter": {
+      "mean_abs_error": 1.3646593560934042,
+      "mean_signed_error": -0.4828662089966865,
+      "median_abs_pct_error": 3.1196792681528893,
+      "mean_abs_pct_error": 4.687212436312185,
+      "pearson_r": 0.8898982640395106,
+      "gt_median": 29.467768315727287
+    },
+    "circularity": {
+      "mean_abs_error": 0.02433071076837852,
+      "mean_signed_error": -0.010407026418975462,
+      "median_abs_pct_error": 1.5534886636366585,
+      "mean_abs_pct_error": 2.930516259089876,
+      "pearson_r": 0.8224956981232375,
+      "gt_median": 0.8580383300332847
+    },
+    "eccentricity": {
+      "mean_abs_error": 0.023321446214642726,
+      "mean_signed_error": 0.0012794662736658944,
+      "median_abs_pct_error": 1.386742740925223,
+      "mean_abs_pct_error": 3.8803245840710106,
+      "pearson_r": 0.9277708322842791,
+      "gt_median": 0.7608751590926206
+    },
+    "solidity": {
+      "mean_abs_error": 0.009668610267005653,
+      "mean_signed_error": -0.00339919933637666,
+      "median_abs_pct_error": 0.5835757596999831,
+      "mean_abs_pct_error": 1.0139604480845508,
+      "pearson_r": 0.6809660607014882,
+      "gt_median": 0.9656488549618321
+    },
+    "mean_intensity": {
+      "mean_abs_error": 20.204187534472545,
+      "mean_signed_error": 6.175953876708251,
+      "median_abs_pct_error": 2.1658273823680743,
+      "mean_abs_pct_error": 2.9977162526034666,
+      "pearson_r": 0.9835075627345268,
+      "gt_median": 616.1409295352324
+    }
+  }
+}

@@ -33,11 +33,11 @@ def split_stems(split):
 
 
 def training_median_diameter():
-    import imageio.v3 as iio  # available via cellpose deps? fall back to tifffile-free PNG reader
+    import cv2  # Cellpose dependency; NOTE OpenCV returns BGR(A), so the RED channel is index 2
     from scipy import ndimage as ndi
     areas = []
     for st in split_stems("training"):
-        m = iio.imread(DATA / "masks" / f"{st}.png")[..., 0]
+        m = cv2.imread(str(DATA / "masks" / f"{st}.png"), cv2.IMREAD_UNCHANGED)[..., 2]
         for v in np.unique(m)[1:]:
             lab, n = ndi.label(m == v)
             if n:

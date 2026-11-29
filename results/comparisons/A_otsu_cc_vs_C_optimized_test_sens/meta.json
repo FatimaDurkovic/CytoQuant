@@ -1,0 +1,10 @@
+{
+  "baseline_run": "20261128-163553_A_otsu_cc_test_83298764",
+  "improved_run": "20261128-163918_C_optimized_test_9f322420",
+  "split": "test",
+  "n_images": 50,
+  "n_gt_objects": 5457,
+  "analysis": "sensitivity (GT < 30 px ignored)",
+  "ci": "paired percentile bootstrap over images, n=2000, seed=0",
+  "timing_caveat": "single-run timings from the benchmark runner; see Phase 3 timing benchmark"
+}

@@ -1,0 +1,48 @@
+{
+  "split": "validation",
+  "configs": [
+    "configs/frozen/A.yaml",
+    "configs/frozen/B.yaml",
+    "configs/frozen/C.yaml"
+  ],
+  "levels": {
+    "gaussian_noise": [
+      0.02,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "blur": [
+      1.0,
+      2.0,
+      3.0,
+      5.0
+    ],
+    "reduced_contrast": [
+      0.75,
+      0.5,
+      0.25,
+      0.1
+    ],
+    "uneven_illumination": [
+      0.25,
+      0.5,
+      0.75,
+      0.9
+    ],
+    "brightness_gain": [
+      0.5,
+      0.75,
+      1.5,
+      2.5
+    ]
+  },
+  "seed": 0,
+  "density_tertile_edges_gt_count": [
+    0.0,
+    105.0,
+    139.33333333333331,
+    231.0
+  ],
+  "notes": "perturbations defined in src/cytoquant/robustness/perturbations.py; synthetic, kept separate from the unmodified benchmark"
+}

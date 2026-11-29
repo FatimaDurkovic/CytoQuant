@@ -92,3 +92,46 @@ some resamples and not others. That width is itself a finding: the baseline is *
    and FN by hand *first*, then run `pytest`.
 3. Open `results/<run_id>/per_image.csv` in Excel. Sort by `count_error`. Which images over-count and
    which under-count? Does that match the figure?
+
+## 2. Phase 2: better algorithms and honest tuning (2026-11-28)
+
+### Top-hat background subtraction (`src/cytoquant/preprocessing/filters.py`)
+"Opening" an image with a disc erases every bright object smaller than the disc. Use a disc larger than any
+nucleus, and what's left is the background glow. Subtract it, and the uneven background disappears.
+The disc radius (40 px) was chosen because the largest training nucleus has a radius of about 28 px.
+- Known limitation, with a test that shows it: near the image edges a gradient is only partly removed.
+- Exercise: run `tophat_background` with radius 10 on a real image and look at the output. Why do large
+  nuclei get hollowed out?
+
+### Distance transform + watershed (`src/cytoquant/segmentation/classical.py`)
+Distance transform: each foreground pixel is replaced by its distance to the nearest background pixel,
+so each nucleus becomes a "hill". Two touching nuclei make two hills with a valley between them.
+h-maxima keeps only hills at least `h` px high (this filters out bumps), and each surviving hill becomes
+a marker. Watershed "floods" outward from the markers and draws a boundary where floods meet.
+- Interview Q: "How did you separate touching nuclei, and what goes wrong if h is too small or too large?"
+  (Too small: one irregular nucleus is cut into pieces, a split error. Too large: neighbours stay merged.)
+
+### Why C is tuned on TRAINING, compared on VALIDATION, tested once on TEST
+If you pick the best of 61 configurations using the same images you then report on, you are partly
+reporting luck: the configuration that happened to suit those 50 images. Tuning on the 100 training
+images and reporting on images the search never saw removes that bias.
+- Exercise: open `results/tuning_C_*/trials.csv`. How much does F1 vary across random configurations?
+  What does that tell you about how sensitive classical pipelines are to their parameters?
+
+### Ablation
+"Did each step help?" Remove one component at a time from the tuned pipeline and measure the change,
+with a paired bootstrap CI. A step whose removal changes nothing (CI includes 0) is not justified.
+
+### Detection metrics: average precision (AP) (`src/cytoquant/detection/metrics.py`)
+A detector gives every box a confidence score. Sort boxes from most to least confident, then walk down
+the list: precision and recall change after each box. AP is the area under that precision-recall curve
+(COCO averages precision at 101 recall levels). mAP is the mean AP over classes, and mAP@[.5:.95] also
+averages over strictness levels (IoU 0.50 to 0.95).
+- Exercise: check `test_ap_perfect_and_half` by hand. Why is the answer 51/101 and not 0.5?
+
+### Computing lessons from this project (real events, worth mentioning in interviews)
+- The laptop ran out of memory during the parameter search. The fix was to make the search
+  *resumable*: trials are generated from the seed, so trial k is always the same configuration, and a
+  check confirms the saved trials match their regenerated parameters.
+- The external model (Cellpose) was put in a separate environment so its dependencies could not change
+  the pinned versions used by the main analysis.
