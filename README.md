@@ -96,6 +96,16 @@ docs/                     methodological notes
 tests/                    pytest suite (synthetic, hand-checked cases)
 ```
 
+## License
+The code and documentation in this repository are released under the [MIT License](LICENSE)
+(Copyright (c) 2026 Fatima Durkovic).
+
+The MIT License does **not** apply to third-party data. Dataset images and annotations keep their original terms:
+- **BBBC039v1** images and masks (and the specimen images in `site/assets/img/`): CC0, Broad Bioimage Benchmark Collection.
+- **TXL-PBC**-derived tables under `results/`: MIT License of the TXL-PBC repository (Gan et al., 2025); the licences of
+  its four source datasets were not verified here.
+- **Cellpose** is a separate project with its own licence; it is not redistributed here.
+
 ## Data and citations
 - **BBBC039v1** (CC0): Caicedo JC, Roth J, Goodman A, et al. Evaluation of Deep Learning Strategies for Nucleus
   Segmentation in Fluorescence Images. *Cytometry A* 95(9):952–965 (2019). doi:10.1002/cyto.a.23863; via the Broad
