@@ -4,8 +4,24 @@
     {
       "name": "cytoquant-app",
       "runtimeExecutable": "C:\\Users\\fdurk\\PROJECTCYTO\\.venv\\Scripts\\streamlit.exe",
-      "runtimeArgs": ["run", "app.py", "--server.port", "8501", "--server.headless", "true"],
+      "runtimeArgs": [
+        "run",
+        "app.py",
+        "--server.port",
+        "8501",
+        "--server.headless",
+        "true"
+      ],
       "port": 8501
+    },
+    {
+      "name": "cytoquant-site",
+      "runtimeExecutable": "C:\\Users\\fdurk\\PROJECTCYTO\\.venv\\Scripts\\python.exe",
+      "runtimeArgs": [
+        "site/build/serve.py",
+        "8610"
+      ],
+      "port": 8610
     }
   ]
 }

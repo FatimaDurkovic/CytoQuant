@@ -71,9 +71,21 @@ py -3.12 -m venv .venv-cellpose
 ```
 Tests: `.\.venv\Scripts\python.exe -m pytest -q`
 
+## Website prototype (`site/`)
+An editorial, static research website (no framework, no build step): homepage, image workbench, ground-truth
+comparison, quantitative benchmarks, morphology atlas, robustness experiments, failure archive, dataset catalogue
+and research documentation. Every result it shows is exported from the saved result files.
+```powershell
+.\.venv\Scripts\python.exe siteuild\export_site_data.py
+.\.venv\Scripts\python.exe siteuild\serve.py
+```
+Then open http://localhost:8610. Specimen images are BBBC039 (CC0), contrast-stretched for display only. The workbench
+shows saved results of the frozen configurations; edited parameters are not executed in the browser.
+
 ## Repository layout
 ```
 app.py, pages/            Streamlit application
+site/                     static editorial website prototype (site/build/ = data export + local server)
 src/cytoquant/            ingestion, preprocessing, segmentation, detection, morphology,
                           benchmarking, robustness, visualization
 configs/                  algorithm configs; configs/frozen/ = configurations used on the test split
