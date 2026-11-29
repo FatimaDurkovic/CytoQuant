@@ -1,0 +1,18 @@
+{
+  "python": "3.12.10",
+  "os": "Windows-11-10.0.26200-SP0",
+  "cpu": "AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+  "logical_cpus": 8,
+  "ram_gb": 7.8,
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-image": "0.26.0",
+    "opencv-python-headless": "5.1.0.95",
+    "pandas": "3.1.1",
+    "tifffile": "2026.11.26",
+    "imageio": "2.38.2"
+  },
+  "git_commit": "HEAD",
+  "git_code_uncommitted_changes": true
+}

@@ -1,0 +1,18 @@
+# Top-level dependencies (Python 3.12). Exact pins go in requirements.txt,
+# generated with `pip freeze` from a verified working install — never hand-typed.
+numpy
+scipy
+pandas
+scikit-image
+scikit-learn
+opencv-python-headless
+tifffile
+imageio
+pyyaml
+matplotlib
+plotly
+streamlit
+psutil
+pytest
+# Phase 5 only (large CPU download, installed separately):
+# torch (CPU build), cellpose

@@ -1,0 +1,81 @@
+{
+  "n_image_files": 200,
+  "n_mask_files": 200,
+  "images_without_mask": [],
+  "masks_without_image": [],
+  "split_sizes": {
+    "training": 100,
+    "validation": 50,
+    "test": 50
+  },
+  "split_duplicates_within": {
+    "training": 0,
+    "validation": 0,
+    "test": 0
+  },
+  "names_in_multiple_splits": [],
+  "split_names_missing_files": [],
+  "files_not_in_any_split": [],
+  "n_plate_entries": 200,
+  "unreadable": [],
+  "exact_duplicate_groups": [],
+  "near_duplicate_pairs_r_gt_0.95": [],
+  "max_offdiag_correlation": 0.8649184107780457,
+  "dtypes": {
+    "uint16": 200
+  },
+  "shapes": [
+    {
+      "height": 520,
+      "width": 696,
+      "n": 200
+    }
+  ],
+  "all_mask_shapes_match": true,
+  "total_nuclei": 23617,
+  "per_split": {
+    "test": {
+      "n_images": 50,
+      "n_nuclei": 5720,
+      "nuclei_per_image_mean": 114.4,
+      "nuclei_per_image_min": 7,
+      "nuclei_per_image_max": 202,
+      "median_area": 637.75,
+      "n_plates": 18,
+      "border_nuclei": 904,
+      "tiny_objects": 263
+    },
+    "training": {
+      "n_images": 100,
+      "n_nuclei": 12001,
+      "nuclei_per_image_mean": 120.01,
+      "nuclei_per_image_min": 0,
+      "nuclei_per_image_max": 194,
+      "median_area": 632.5,
+      "n_plates": 20,
+      "border_nuclei": 1997,
+      "tiny_objects": 512
+    },
+    "validation": {
+      "n_images": 50,
+      "n_nuclei": 5896,
+      "nuclei_per_image_mean": 117.92,
+      "nuclei_per_image_min": 0,
+      "nuclei_per_image_max": 231,
+      "median_area": 631.5,
+      "n_plates": 20,
+      "border_nuclei": 968,
+      "tiny_objects": 280
+    }
+  },
+  "plates_shared_between_splits": {
+    "training&validation": 20,
+    "test&training": 18,
+    "test&validation": 18
+  },
+  "n_plates_total": 20,
+  "intensity_overall": {
+    "min": 110,
+    "max": 4095
+  }
+}

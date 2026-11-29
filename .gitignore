@@ -1,0 +1,32 @@
+# Data and large artifacts
+datasets/raw/
+datasets/extracted/
+*.zip
+*.tif
+*.tiff
+models/
+*.pth
+*.pt
+~/.cellpose/
+
+# Results: keep summaries, ignore bulk per-image outputs
+results/**/predictions/
+results/**/overlays/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private
+.env
+.claude/settings.local.json

@@ -1,0 +1,5 @@
+# Algorithm A: global Otsu + connected components (conventional baseline).
+# This baseline has no tunable parameters by design. connectivity=2 means 8-neighbour.
+algorithm: A
+params:
+  connectivity: 2
