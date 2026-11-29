@@ -8,6 +8,9 @@ cloudpickle==3.1.3
 colorama==0.4.6
 contourpy==1.4.0
 cycler==0.12.1
+# Editable Git install with no remote (cytoquant==0.0.1)
+-e c:\users\fdurk\projectcyto
+et_xmlfile==2.0.0
 fonttools==4.69.1
 h11==0.16.0
 idna==3.20
@@ -26,6 +29,7 @@ narwhals==2.29.0
 networkx==3.7
 numpy==2.5.5
 opencv-python-headless==5.1.0.95
+openpyxl==3.1.5
 packaging==26.4
 pandas==3.1.1
 pillow==13.0.0

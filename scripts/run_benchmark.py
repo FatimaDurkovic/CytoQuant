@@ -40,7 +40,11 @@ from cytoquant.benchmarking.metrics import evaluate_image  # noqa: E402
 from cytoquant.benchmarking.stats import summarize_with_ci  # noqa: E402
 from cytoquant.ingestion.bbbc039 import BBBC039Paths, load_image, load_mask, read_split  # noqa: E402
 
-ALGORITHMS = {"A": "cytoquant.segmentation.algorithm_a"}
+ALGORITHMS = {
+    "A": "cytoquant.segmentation.algorithm_a",
+    "B": "cytoquant.segmentation.algorithm_b",
+    "C": "cytoquant.segmentation.algorithm_c",
+}
 SENSITIVITY_MIN_AREA = 30  # pre-registered 2026-11-28 (see DATASET_AUDIT.md)
 DATA_ROOT = ROOT / "datasets" / "extracted" / "BBBC039"
 DATASET_VERSION = "BBBC039v1 (images.zip sha256 6f30a5d4)"
@@ -63,7 +67,18 @@ def main() -> None:
     cfg_text = cfg_path.read_text()
     cfg = yaml.safe_load(cfg_text)
     cfg_hash = hashlib.sha256(cfg_text.encode()).hexdigest()
-    algo = importlib.import_module(ALGORITHMS[cfg["algorithm"]])
+    external = cfg.get("external_predictions")
+    if external:
+        # Algorithm D (external reference model): predictions + timings were produced by a separate
+        # script/environment; here they are scored with exactly the same metrics code.
+        class _Ext:
+            NAME = cfg["name"]
+            VERSION = cfg["version"]
+        algo = _Ext
+        ext_dir = ROOT / external
+        ext_times = pd.read_csv(ext_dir / "timing.csv").set_index("stem").algo_time_s
+    else:
+        algo = importlib.import_module(ALGORITHMS[cfg["algorithm"]])
     np.random.seed(args.seed)
 
     run_id = f"{datetime.now():%Y%m%d-%H%M%S}_{algo.NAME}_{args.split}_{cfg_hash[:8]}"
@@ -75,7 +90,8 @@ def main() -> None:
     stems = read_split(paths, args.split)
 
     # warm-up: one untimed call so one-off costs (imports, caches) don't distort timing
-    algo.segment(load_image(paths, stems[0]), cfg.get("params"))
+    if not external:
+        algo.segment(load_image(paths, stems[0]), cfg.get("params"))
 
     rows = []
     t_total0 = time.perf_counter()
@@ -85,8 +101,12 @@ def main() -> None:
         img = load_image(paths, st)
         gt = load_mask(paths, st)
         t1 = time.perf_counter()
-        pred = algo.segment(img, cfg.get("params"))
-        t2 = time.perf_counter()
+        if external:
+            pred = np.load(ext_dir / f"{st}.npz")["labels"]
+            t2 = t1 + float(ext_times[st])
+        else:
+            pred = algo.segment(img, cfg.get("params"))
+            t2 = time.perf_counter()
         np.savez_compressed(out / "predictions" / f"{st}.npz", labels=pred)
         prim = evaluate_image(gt, pred)
         sens = evaluate_image(gt, pred, gt_min_area=SENSITIVITY_MIN_AREA)
@@ -115,7 +135,7 @@ def main() -> None:
         "primary": summarize_with_ci(df, args.n_boot, args.seed),
         "sensitivity_gt_min_area_30px": summarize_with_ci(sens_df, args.n_boot, args.seed),
         "timing": {
-            "warmup": "1 untimed call on first image",
+            "warmup": "external: see model script" if external else "1 untimed call on first image",
             "algo_s_per_image_mean": float(df.algo_time_s.mean()),
             "algo_s_per_image_median": float(df.algo_time_s.median()),
             "workflow_s_per_image_mean": float(df.workflow_time_s.mean()),

@@ -1,0 +1,3 @@
+# Algorithm B: fixed a-priori defaults (see src/cytoquant/segmentation/algorithm_b.py)
+algorithm: B
+params: {}

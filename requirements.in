@@ -16,3 +16,4 @@ psutil
 pytest
 # Phase 5 only (large CPU download, installed separately):
 # torch (CPU build), cellpose
+openpyxl

@@ -15,6 +15,7 @@ results/**/overlays/
 
 # Python
 .venv/
+.venv-*/
 __pycache__/
 *.pyc
 .pytest_cache/
@@ -30,3 +31,4 @@ Thumbs.db
 # Private
 .env
 .claude/settings.local.json
+results/cellpose_raw/
