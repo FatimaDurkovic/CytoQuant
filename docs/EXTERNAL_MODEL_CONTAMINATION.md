@@ -15,15 +15,15 @@ The same Methods section says the nuclear dataset (1,139 images) also contains B
 and the BBBC039 page itself says "A small fraction of the images in this dataset overlap with the BBBC038 collection".
 Only 111 of the 1,139 images were held out for testing, and the preprint doesn't say which ones.
 
-## What we could not verify
+## What could not be verified
 - The published version (Nature Methods 18, 100–106, 2021; doi:10.1038/s41592-020-01018-x) was not accessible
-  (paywalled; not open access in Europe PMC), so we could not confirm that it says the same thing.
-- We could not confirm whether the built-in `nuclei` model shipped in Cellpose 3 (the version we use) was trained on
+  (paywalled; not open access in Europe PMC), so it could not be confirmed that it says the same thing.
+- It could not be confirmed whether the built-in `nuclei` model shipped in Cellpose 3 (the version used here) was trained on
   exactly this dataset. Current Cellpose documentation describes only the newer SAM-based models.
 
 ## Consequence for CytoQuant
 - **Algorithm D (Cellpose) must be treated as a possibly contaminated reference.** Some or all of the BBBC039 test
-  images may have been in its training data, so its score on our test split is likely optimistic. It does **not**
+  images may have been in its training data, so its score on this test split is likely optimistic. It does **not**
   measure generalization to unseen images.
 - Algorithms A–C never saw test images: A has no parameters, B uses fixed defaults, and C was tuned on the training split only.
 - Fair claims: "Cellpose, a pretrained deep-learning model whose published training data included BBBC039, reached X."

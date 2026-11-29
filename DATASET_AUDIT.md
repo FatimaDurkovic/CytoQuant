@@ -39,7 +39,7 @@ removed from the extracted copy only.
 
 **Bit depth.** The images are stored as 16-bit, but the maximum value is 4095 = 2¹² − 1, so the camera
 data are **12-bit**. 26 images contain at least one pixel at 4095, which means they are probably saturated
-(clipped) in their brightest nuclei. We never rescale by 65535, and we keep the raw values.
+(clipped) in their brightest nuclei. Images are never rescaled by 65535; raw values are kept.
 
 ### Mask encoding (verified, not assumed)
 The masks are 4-channel PNGs. Channel 0 holds the values 0 (background) and 1–3; channels 1 and 2 are
@@ -48,7 +48,7 @@ touching nuclei get different values, but many separate nuclei share each value.
 "One colour = one nucleus" would therefore find only 2–3 objects per image, which is wrong. The decoder
 (`cytoquant.ingestion.bbbc039.decode_mask`) labels connected regions **within** each value.
 The choice of connectivity barely matters: 4-connectivity gives 23,617 objects and 8-connectivity gives
-23,615. We use 4-connectivity and cover the decoder with unit tests (`tests/test_bbbc039_decode.py`).
+23,615. The decoder uses 4-connectivity and cover the decoder with unit tests (`tests/test_bbbc039_decode.py`).
 
 ### Official splits (from `metadata/training.txt`, `validation.txt`, `test.txt`)
 | Split | Images | Annotated nuclei | Nuclei / image (mean, min–max) | Median nucleus area (px) | Nuclei touching border | GT objects < 30 px |
@@ -67,7 +67,7 @@ belongs to exactly one split.
 - Every image comes from a different (plate, well), so **no well crosses a split**.
 - The official splits are **not grouped by plate**: 20 plates in training and validation, 18 in test, and
   18–20 plates shared between each pair of splits. Test-set performance therefore measures generalization
-  to new wells and fields of the same screen, not to new plates or new experiments. We keep the official
+  to new wells and fields of the same screen, not to new plates or new experiments. The official splits are kept
   splits for comparability with the literature and report this as a limitation.
 
 ### Issues needing a decision

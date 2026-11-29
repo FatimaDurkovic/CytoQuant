@@ -5,7 +5,7 @@ from saved result files, identified by run ID. Research/educational software; no
 
 ## 1. Abstract
 Counting and measuring nuclei is a basic step in quantitative microscopy, but simple image-processing pipelines are
-rarely validated rigorously. We benchmarked four nuclear segmentation methods on BBBC039 (Hoechst-stained U2OS
+rarely validated rigorously. This project benchmarked four nuclear segmentation methods on BBBC039 (Hoechst-stained U2OS
 cells; 200 images with manual instance masks): **A**, global Otsu thresholding; **B**, a classical pipeline with
 background subtraction and marker-controlled watershed using fixed defaults; **C**, the same building blocks with
 parameters selected by a seeded random search on the training split; and **D**, the pretrained Cellpose `nuclei`
@@ -15,7 +15,7 @@ one-to-one IoU matching, and image-level bootstrap confidence intervals. On test
 0.965, recall 0.870), +15.3 points over A (paired 95% CI +13.3 to +17.1) and +1.9 over B (CI +1.1 to +2.8). C did
 **not** reduce counting error versus A (MAE 11.3 vs 10.7 nuclei per image; CI of the difference −1.4 to +2.7), and
 its boundaries were less accurate than B's (nuclear area inflated by about 12%). Controlled perturbation experiments
-showed that C, best on clean images, collapses under moderate added noise (F1 0.31 vs 0.88 for B). We traced this
+showed that C, best on clean images, collapses under moderate added noise (F1 0.31 vs 0.88 for B). The cause was traced
 to a noise-floor parameter chosen on clean training data. Cellpose scored highest (F1 0.945), but its published
 training data included BBBC039, so it is reported only as a possibly contaminated reference. The project shows that
 parameter optimization improves detection on in-distribution data while introducing measurable trade-offs in
@@ -173,7 +173,7 @@ k = 5 alone, F1 recovers (0.914 vs 0.778 for frozen C on the diagnostic image).
 merges increase with density.
 
 ## 10. Secondary task: TXL-PBC blood-cell detection
-A separate **bounding-box** task (never mixed with segmentation metrics). We used a classical, interpretable detector
+A separate **bounding-box** task (never mixed with segmentation metrics). The detector is classical and interpretable
 (`src/cytoquant/detection/classical_pbc.py`):
 - *Cells:* green-channel Otsu threshold.
 - *Stained nuclei:* a purple index (B − R): WBC nuclei and platelets stain purple, RBCs pink.

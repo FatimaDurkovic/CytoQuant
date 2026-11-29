@@ -14,7 +14,7 @@ optimistically biased — a form of data leakage.
 measure agreement with annotators, not "truth".
 - Interview Q: "What are the limitations of your ground truth?"
 
-## 0b. What the audit taught us (2026-11-28)
+## 0b. What the audit showed (2026-11-28)
 **Bit depth.** The files are `uint16` (0–65535), but the brightest pixel in the whole dataset is 4095.
 That is the limit of a 12-bit camera. A pixel at exactly 4095 is *saturated*: the true brightness was
 higher, and the camera clipped it.
@@ -25,7 +25,7 @@ higher, and the camera clipped it.
 **Label images and the "map colouring" trick.** A label image stores one integer per pixel:
 0 is background and 1, 2, 3… are individual nuclei. BBBC039 saves space by reusing only 3 colours,
 like a political map where neighbouring countries get different colours. To recover individual
-nuclei, we find *connected regions* of each colour.
+nuclei, the decoder finds *connected regions* of each colour.
 - Exercise: in `tests/test_bbbc039_decode.py`, add a test where two same-coloured squares touch
   only at a corner. Predict whether the decoder returns 1 or 2 objects (hint: `connectivity=1` means
   4-neighbours), then run `pytest` to check yourself.
@@ -34,7 +34,7 @@ nuclei, we find *connected regions* of each colour.
 If a plate appears in both training and test, the test is easier than "a brand-new experiment".
 - Interview Q: "Does your test set measure generalization to new experiments? Why or why not?"
 
-**Don't silently clean the ground truth.** We found 1,055 tiny annotated objects. Deleting them would
+**Don't silently clean the ground truth.** The audit found 1,055 tiny annotated objects. Deleting them would
 change every metric. The honest approach is to pick a rule *before* seeing results and to report both
 versions.
 
@@ -46,7 +46,7 @@ measures how far apart the two groups' average brightness is (weighted by group 
 threshold where the groups are most separated. Its built-in assumption is that the histogram has
 two humps.
 
-What we saw on the validation split:
+What the validation split showed:
 - **Empty image (L10):** there is only one hump (noise), but Otsu still splits it, so it reports 4,406 "nuclei".
 - **Image F22:** one very bright clump creates a third hump. The threshold lands between the clump and
   everything else, so 150 normal nuclei are missed.
@@ -71,7 +71,7 @@ this pixel nucleus or not?" It can't tell two touching nuclei from one merged bl
 - Precision = TP/(TP+FP): of what I called a nucleus, how much really was one?
 - Recall = TP/(TP+FN): of the real nuclei, how many did I find?
 - F1 = their harmonic mean. It is low if either one is low.
-- **Micro vs per-image averaging:** "micro" pools all TP/FP/FN first, so every nucleus counts equally. Our
+- **Micro vs per-image averaging:** "micro" pools all TP/FP/FN first, so every nucleus counts equally. The
   headline numbers are micro. The per-image mean treats every image equally. Both are saved.
 
 ### Counting metrics
@@ -136,7 +136,7 @@ averages over strictness levels (IoU 0.50 to 0.95).
 - The external model (Cellpose) was put in a separate environment so its dependencies could not change
   the pinned versions used by the main analysis.
 
-## 3. Phase 3: what the held-out test taught us (2026-11-28)
+## 3. Phase 3: what the held-out test showed (2026-11-28)
 
 ### "Better" depends on the metric
 On test, C beats B on F1 at IoU 0.5 (+1.9 points) but **loses** on F1 at stricter IoU (−3.5 points) and on Dice
@@ -154,16 +154,16 @@ noise specks and under-counts merged nuclei, and the two errors cancel in the co
 Moderate added noise: C's F1 drops 0.91 → 0.31 while B stays at 0.88. Cause: C's noise floor (median + 8σ,
 unsmoothed) climbs above nuclear brightness. Read docs/ROBUSTNESS_FINDING_C_NOISE_FLOOR.md and run
 `scripts/diagnose_noise_floor.py` yourself.
-- Interview Q: "How do you know your model will work on a different microscope?" (Honest answer: we don't;
-  here's what our perturbation tests showed, and here's the failure we found.)
+- Interview Q: "How do you know your model will work on a different microscope?" (Honest answer: it can't be known without testing;
+  here's what the perturbation tests showed, and here's the failure they found.)
 
 ### Data contamination
-Cellpose scored best (F1 0.945), but its training data included BBBC039, so it may have seen our test images.
+Cellpose scored best (F1 0.945), but its training data included BBBC039, so it may have seen these test images.
 - Interview Q: "Why didn't you just report that the deep-learning model wins?"
 
 ### Biology of the worst image
 Image A12 contains clusters of small, bright fragments. Hoechst binds DNA; condensed or fragmented chromatin
-(e.g. apoptosis, mitotic catastrophe) looks like this. We can say "consistent with", not "is", because there's no
+(e.g. apoptosis, mitotic catastrophe) looks like this. The right wording is "consistent with", not "is", because there's no
 viability stain or compound label.
 - Exercise: look up the nuclear morphology of apoptosis (pyknosis, karyorrhexis) and compare it with
   `reports/figures/*_A12_s7_*.png`.
@@ -171,7 +171,7 @@ viability stain or compound label.
 ## 4. Phase 6: blood-cell detection (TXL-PBC)
 - Bounding boxes ≠ masks: they say *where* a cell is, not its exact shape, so they're scored with AP and mAP,
   never Dice.
-- Our colour rules (purple = nucleus, pink = RBC) worked on 3 of 4 image sources (WBC AP 0.83–0.93) but scored
+- The colour rules (purple = nucleus, pink = RBC) worked on 3 of 4 image sources (WBC AP 0.83–0.93) but scored
   0.000 on Raabin-WBC. Lesson: rules tuned on pooled data can fail completely on one subgroup. Always report
   results per source or per subgroup.
 - Exercise: open two test images, one from PBC and one from Raabin-WBC (source names are in
