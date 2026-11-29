@@ -32,3 +32,7 @@ Thumbs.db
 .env
 .claude/settings.local.json
 results/cellpose_raw/
+
+# Local editor / assistant config
+.claude/launch.json
+.claude/settings.local.json
