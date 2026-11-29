@@ -27,9 +27,9 @@ Mentoring, explanation and scientific defensibility matter more than feature cou
 - Use Python 3.12 in a project venv (`.venv`). System default Python 3.15 is too new for some
   scientific wheels. Pin versions in `requirements.txt` from an actual working install (`pip freeze`).
 
-## Architecture (planned)
+## Architecture
 ```
-app.py                 Streamlit entry point (Phase 4)
+app.py, pages/         Streamlit app (reads results/registry.json only)
 src/cytoquant/
   ingestion/           image + mask loading, validation, bit-depth preservation
   preprocessing/       filters, background/illumination correction, normalization
@@ -37,7 +37,8 @@ src/cytoquant/
   detection/           TXL-PBC bounding-box pipeline (Phase 6)
   morphology/          regionprops-based per-object features
   benchmarking/        matching, metrics, counting, timing, statistics, comparisons
-  robustness/          perturbations + ablation
+  robustness/          perturbations (ablation is scripts/run_ablation.py)
+  preprocessing/       filters.py (top-hat, illumination, CLAHE, noise estimate)
   visualization/       overlays, figures
   reporting/           reports, resume statements from verified results
 configs/               YAML algorithm + experiment configs (frozen configs are versioned)
@@ -73,3 +74,12 @@ tests/                 pytest (synthetic fixtures + small real-data smoke tests)
 
 ## Tracking files to keep current
 ROADMAP.md, PROGRESS.md, LEARNING_LOG.md, DATASET_AUDIT.md, EXPERIMENT_LOG.csv.
+
+## Workflow rules learned the hard way (2026-11-28)
+- This laptop has ~7 GB RAM and a ~29 GB commit limit that other apps nearly fill: run ONE heavy job at a time,
+  <= 3 worker processes, and make long searches resumable (seed-deterministic trials, incremental CSV).
+- Never `git add -A` without checking `.gitignore` covers new environments/data (`.venv-*/`, datasets, predictions).
+- Cellpose lives in `.venv-cellpose` (separate pins: requirements-cellpose.txt); its predictions are scored by the
+  main-env runner via `external_predictions` configs.
+- Official results = earliest test run per algorithm in results/registry.json (scripts/build_registry.py).
+- Frozen configs are hashed in configs/frozen/SHA256SUMS.txt; never edit them.

@@ -31,7 +31,7 @@ Depends on: Phase 0.
 match); Algorithm A evaluated on the **validation** split with results saved to `results/<run_id>/`
 and logged in EXPERIMENT_LOG.csv; owner can explain Otsu and IoU matching (LEARNING_LOG exercises 1–3).
 
-## Phase 2 — Algorithm development (validation split only)
+## Phase 2 — Algorithm development ✅ (2026-11-28; C tuned on TRAINING, compared on validation)
 - Algorithm B: preprocessing + distance transform + marker-controlled watershed + cleanup
 - Algorithm C: configurable preprocessing, adaptive separation, size/shape filters, parameter search
   on validation (grid/random search, fixed seed, all trials logged)
@@ -40,7 +40,7 @@ and logged in EXPERIMENT_LOG.csv; owner can explain Otsu and IoU matching (LEARN
 **Acceptance:** B and C each beat or are honestly compared to A on validation with paired bootstrap CIs;
 every trial logged; chosen configs written to `configs/frozen/` with a hash.
 
-## Phase 3 — Scientific validation (held-out test)
+## Phase 3 — Scientific validation (held-out test) ✅ (frozen at commit c72e9be; one test run per algorithm)
 - Run frozen A, B, C once on the test split
 - Comparison table (absolute / relative improvement, CIs, n images / n objects)
 - Morphology accuracy (area, perimeter, equivalent diameter, circularity on matched pairs)
@@ -51,20 +51,20 @@ every trial logged; chosen configs written to `configs/frozen/` with a hash.
 **Acceptance:** test results produced by a single scripted command from frozen configs; no config
 change after the test run (or, if one is made, it is logged as a new, clearly labelled run).
 
-## Phase 4 — Streamlit application
+## Phase 4 — Streamlit application ✅ (all 6 pages verified in browser 2026-11-28)
 Pages: Overview, Image Analysis, Ground-Truth Comparison, Benchmarks, Failure Analysis, Reports.
 **Acceptance:** every displayed metric is read from `results/` files (no hard-coded numbers);
 app runs on the laptop; basic smoke test of each page.
 
-## Phase 5 — External reference (Cellpose, CPU)
+## Phase 5 — External reference (Cellpose, CPU) ✅ (contamination documented: docs/EXTERNAL_MODEL_CONTAMINATION.md)
 **Acceptance:** Cellpose evaluated on the same test images with the same metrics; version + model
 recorded; training-data overlap with BBBC039 investigated and documented as a limitation.
 
-## Phase 6 — TXL-PBC detection (separate task, optional)
+## Phase 6 — TXL-PBC detection (separate task, optional) — classical baseline (deep learning deferred: no GPU, RAM limits)
 Audit → classical or justified learned detector → per-class P/R, mAP@0.5, mAP@0.5:0.95 on official test.
 **Acceptance:** own audit section; no mixing with segmentation metrics.
 
-## Phase 7 — Portfolio
+## Phase 7 — Portfolio — README, technical report, figures, achievements written; owner to set git identity and push
 README with reproduction steps, technical report (genuine references), figures, verified resume
 statements generated from results files, LICENSE, clean git history.
 

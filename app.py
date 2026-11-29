@@ -29,7 +29,8 @@ with c1:
         "training / validation / test splits preserved.\n"
         "- **Algorithms:** A = global Otsu + connected components (baseline); B = background subtraction + "
         "marker-controlled watershed with fixed defaults; C = same building blocks with parameters chosen by "
-        "seeded random search on the **training** split only.\n"
+        "seeded random search on the **training** split only; D = Cellpose `nuclei` model (external reference, "
+        "possibly contaminated).\n"
         "- **Protocol:** validation used only to compare and develop; each frozen configuration evaluated "
         "**once** on the held-out test split.\n"
         "- **Metrics:** one-to-one IoU ≥ 0.5 matching (precision, recall, F1), F1 across IoU 0.50–0.95, "
@@ -65,6 +66,11 @@ else:
                      "F1 (IoU .50–.95)": p["f1_mean_over_iou_0.50_0.95"], "Dice": p["fg_dice_image_mean"],
                      "Count MAE": p["count_mae"], "Run ID": s["run_id"]})
     st.dataframe(pd.DataFrame(rows).style.format(precision=3), width="stretch", hide_index=True)
+    if any(k.startswith("D") for k in reg["test_runs"]):
+        st.markdown(note("<b>D = Cellpose</b> (external pretrained model, not a CytoQuant method). Its published "
+                         "training data included BBBC039, so it may have seen these test images: treat D as a "
+                         "best-case reference, not evidence of generalization. See "
+                         "docs/EXTERNAL_MODEL_CONTAMINATION.md.", "warn"), unsafe_allow_html=True)
     st.markdown(source("results/registry.json"), unsafe_allow_html=True)
 
 st.divider()

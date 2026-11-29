@@ -135,3 +135,35 @@ averages over strictness levels (IoU 0.50 to 0.95).
   check confirms the saved trials match their regenerated parameters.
 - The external model (Cellpose) was put in a separate environment so its dependencies could not change
   the pinned versions used by the main analysis.
+
+## 3. Phase 3: what the held-out test taught us (2026-11-28)
+
+### "Better" depends on the metric
+On test, C beats B on F1 at IoU 0.5 (+1.9 points) but **loses** on F1 at stricter IoU (−3.5 points) and on Dice
+(−2.1 points), because C draws nuclei about 12% too large. C was tuned for detection, so it got better at detection.
+- Interview Q: "Your optimized algorithm got worse on some metrics. Why, and which would you deploy?"
+  (Answer: it depends on the endpoint. Counting/detection → C; morphology → B. Say why.)
+
+### Counting error can hide bad detection
+Baseline A has a *lower* count MAE than C on test (10.7 vs 11.3) despite much worse F1 (0.76 vs 0.92): A over-counts
+noise specks and under-counts merged nuclei, and the two errors cancel in the count.
+- Exercise: in `results/20261128-163553_A_otsu_cc_test_83298764/per_image.csv`, find an image where
+  `count_error` ≈ 0 but `fp` and `fn` are both large.
+
+### Robustness: the optimized pipeline was the fragile one
+Moderate added noise: C's F1 drops 0.91 → 0.31 while B stays at 0.88. Cause: C's noise floor (median + 8σ,
+unsmoothed) climbs above nuclear brightness. Read docs/ROBUSTNESS_FINDING_C_NOISE_FLOOR.md and run
+`scripts/diagnose_noise_floor.py` yourself.
+- Interview Q: "How do you know your model will work on a different microscope?" (Honest answer: we don't;
+  here's what our perturbation tests showed, and here's the failure we found.)
+
+### Data contamination
+Cellpose scored best (F1 0.945), but its training data included BBBC039, so it may have seen our test images.
+- Interview Q: "Why didn't you just report that the deep-learning model wins?"
+
+### Biology of the worst image
+Image A12 contains clusters of small, bright fragments. Hoechst binds DNA; condensed or fragmented chromatin
+(e.g. apoptosis, mitotic catastrophe) looks like this. We can say "consistent with", not "is", because there's no
+viability stain or compound label.
+- Exercise: look up the nuclear morphology of apoptosis (pyknosis, karyorrhexis) and compare it with
+  `reports/figures/*_A12_s7_*.png`.

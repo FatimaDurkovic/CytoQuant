@@ -51,12 +51,20 @@ def main():
         meta = load(f"{comp[key]}/meta.json")
         mae = c.loc["Count MAE (nuclei/image)"]
         f1 = c.loc["F1 (micro, IoU>=0.5)"]
-        rel_mae = mae.relative_change_pct
-        verb = "Reduced" if float(rel_mae) > 0 else "Did not reduce (changed by)"
+        rel_mae = float(mae.relative_change_pct)
+        ci_excludes_zero = mae.diff_ci95_high < 0 or mae.diff_ci95_low > 0
+        if rel_mae > 0 and ci_excludes_zero:
+            txt = (f"Reduced mean absolute nuclear counting error by {rel_mae:.1f}% relative to a conventional "
+                   f"Otsu-thresholding baseline ({mae.baseline:.1f} -> {mae.improved:.1f} nuclei per image; paired 95% CI "
+                   f"of the difference {mae.diff_ci95_low:.1f} to {mae.diff_ci95_high:.1f}) on {meta['n_images']} held-out images.")
+            ok = True
+        else:
+            txt = (f"NON-RESULT (reported for honesty): counting error was not significantly reduced versus the Otsu "
+                   f"baseline (MAE {mae.baseline:.1f} -> {mae.improved:.1f} nuclei per image; paired 95% CI of the difference "
+                   f"{mae.diff_ci95_low:+.1f} to {mae.diff_ci95_high:+.1f}). The baseline's over- and under-counting partly cancel.")
+            ok = False
         out.append({
-            "text": (f"{verb} mean absolute nuclear counting error by {abs(float(rel_mae)):.1f}% relative to a conventional "
-                     f"Otsu-thresholding baseline ({mae.baseline:.1f} → {mae.improved:.1f} nuclei per image; paired 95% CI of "
-                     f"the difference {mae.diff_ci95_low:.1f} to {mae.diff_ci95_high:.1f}) on {meta['n_images']} held-out images."),
+            "text": txt, "resume_suitable": ok,
             "run_id": meta["improved_run"], "baseline_run": meta["baseline_run"], "split": meta["split"],
             "sample_size": f"{meta['n_images']} images / {meta['n_gt_objects']} nuclei", "config": "configs/frozen/C.yaml",
             "raw_results": f"{comp[key]}/comparison.csv"})
@@ -78,6 +86,19 @@ def main():
                 "run_id": Path(reg["timing"]).stem, "split": "validation (timing only, no accuracy)",
                 "sample_size": "50 images × 5 repeats", "config": "configs/frozen/A.yaml, C.yaml",
                 "raw_results": reg["timing"]})
+    if reg.get("robustness"):
+        rs = pd.read_csv(ROOT / reg["robustness"] / "summary.csv")
+        g = rs[(rs.perturbation == "gaussian_noise") & (rs.level_index == 2)].set_index("algorithm").f1
+        clean = rs[rs.perturbation == "none"].set_index("algorithm").f1
+        if {"B", "C"} <= set(g.index):
+            out.append({
+                "text": (f"Designed controlled robustness experiments (5 perturbation types x 4 severities) revealing that the "
+                         f"parameter-optimized pipeline, best on clean images (F1 {clean['C']:.3f}), fell to F1 {g['C']:.3f} under "
+                         f"moderate Gaussian noise while a simpler pipeline held {g['B']:.3f}; traced the failure to noise-floor "
+                         f"estimation on unsmoothed images."),
+                "resume_suitable": True, "run_id": Path(reg["robustness"]).name, "split": "validation (synthetic perturbations)",
+                "sample_size": "50 images per condition", "config": "configs/frozen/B.yaml, C.yaml",
+                "raw_results": f"{reg['robustness']}/summary.csv"})
     morph = reg.get("morphology", {})
     mk = next((k for k in morph if k.startswith("C")), None)
     if mk and "C" in by:
@@ -90,16 +111,19 @@ def main():
                      f"ground truth across {acc['n_pairs_evaluated']:,} matched nuclei."),
             "run_id": acc["run_id"], "split": acc["split"], "sample_size": f"{acc['n_pairs_evaluated']} matched pairs",
             "config": "configs/frozen/C.yaml", "raw_results": morph[mk]})
+    for s in out:
+        s.setdefault("resume_suitable", True)
     (ROOT / "reports").mkdir(exist_ok=True)
     (ROOT / "reports" / "achievements.json").write_text(json.dumps({"disclaimer": DISCLAIMER, "statements": out},
                                                                    indent=2, ensure_ascii=False), encoding="utf-8")
     md = ["# Verified achievement statements\n", f"_{DISCLAIMER}_\n"]
     for s in out:
-        md.append(f"- {s['text']}\n  - run `{s['run_id']}` · split {s['split']} · n = {s['sample_size']} · config "
+        flag = "" if s.get("resume_suitable", True) else "**(not for resume use)** "
+        md.append(f"- {flag}{s['text']}\n  - run `{s['run_id']}` · split {s['split']} · n = {s['sample_size']} · config "
                   f"`{s['config']}`" + (f" · baseline `{s['baseline_run']}`" if s.get("baseline_run") else "")
                   + f" · raw `{s['raw_results']}`")
     (ROOT / "reports" / "achievements.md").write_text("\n".join(md) + "\n", encoding="utf-8")
-    print("\n".join(md))
+    print(f"{len(out)} statements written to reports/achievements.md")
 
 
 if __name__ == "__main__":

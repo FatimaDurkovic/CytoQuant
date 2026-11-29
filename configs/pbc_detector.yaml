@@ -1,0 +1,12 @@
+# Classical TXL-PBC detector, selected on 300 train images (results/tuning_pbc_20261128-174057, trial 30, train mAP50 0.3619)
+params:
+  purple_thr: 0.08
+  purple_dark: 0.7
+  wbc_area_r2: 0.5
+  plt_min_r2: 0.1
+  wbc_expand: 1.25
+  plt_expand: 1.5
+  rbc_min_dist: 0.6
+  rbc_min_area_r2: 1.2
+  rbc_max_area_r2: 12.0
+  purple_dilate_r: 0.5

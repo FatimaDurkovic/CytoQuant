@@ -63,15 +63,28 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--trials", type=int, default=30)
     ap.add_argument("--workers", type=int, default=3)
+    ap.add_argument("--resume", default=None, help="existing results/tuning_pbc_* dir")
     a = ap.parse_args()
     rng = random.Random(0)
     stems = T.list_images(DATA_ROOT, "train")
     subset = sorted(rng.sample(stems, 300))
     trials = [(0, dict(D.DEFAULT_CONFIG))] + [(i, {k: rng.choice(v) for k, v in SPACE.items()}) for i in range(1, a.trials + 1)]
-    out = ROOT / "results" / f"tuning_pbc_{datetime.now():%Y%m%d-%H%M%S}"
-    out.mkdir(parents=True)
-    (out / "subset.json").write_text(json.dumps(subset))
-    rows = []
+    # trials and subset are generated from the seed first, so resuming reproduces them exactly
+    if a.resume:
+        out = Path(a.resume).resolve()
+        assert json.loads((out / "subset.json").read_text()) == subset, "subset mismatch"
+        rows = pd.read_csv(out / "trials.csv").to_dict("records")
+        done = {int(r["trial"]) for r in rows}
+        for r in rows:
+            regen = dict(trials)[int(r["trial"])]
+            assert all(str(r[f"p_{k}"]) == str(v) for k, v in regen.items()), f"trial {r['trial']} mismatch"
+        trials = [tr for tr in trials if tr[0] not in done]
+        print(f"resuming: {len(done)} done, {len(trials)} remaining", flush=True)
+    else:
+        out = ROOT / "results" / f"tuning_pbc_{datetime.now():%Y%m%d-%H%M%S}"
+        out.mkdir(parents=True)
+        (out / "subset.json").write_text(json.dumps(subset))
+        rows = []
     with Pool(a.workers, initializer=_init, initargs=(subset,)) as pool:
         for r in pool.imap_unordered(_trial, trials):
             rows.append(r)

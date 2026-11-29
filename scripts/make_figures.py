@@ -42,19 +42,23 @@ def main():
     for i, (a, run) in enumerate(tests.items()):
         p = load(f"{run}/summary.json")["primary"]
         vals = [p[m] for m, _ in metrics]
-        err = [[0] * len(metrics), [0] * len(metrics)]
+        # error bars only where a CI was actually computed (NaN -> no bar; never a fake zero-width CI)
+        err = np.full((2, len(metrics)), np.nan)
         for j, (m, _) in enumerate(metrics):
             if m in p["ci95"]:
-                err[0][j], err[1][j] = vals[j] - p["ci95"][m][0], p["ci95"][m][1] - vals[j]
-            elif m == "fg_dice_image_mean":
-                err[0][j], err[1][j] = vals[j] - p["ci95"]["fg_dice_image_mean"][0], p["ci95"]["fg_dice_image_mean"][1] - vals[j]
-        ax.bar(np.arange(len(metrics)) + i * w, vals, w, yerr=err, capsize=2, color=COL[a], label=f"Algorithm {a}")
+                err[0, j], err[1, j] = vals[j] - p["ci95"][m][0], p["ci95"][m][1] - vals[j]
+        ax.bar(np.arange(len(metrics)) + i * w, vals, w, color=COL[a], label=f"Algorithm {a}")
+        ok = ~np.isnan(err[0])
+        ax.errorbar((np.arange(len(metrics)) + i * w)[ok], np.array(vals)[ok], yerr=err[:, ok], fmt="none",
+                    ecolor="#222", capsize=2, lw=0.9)
     ax.set_xticks(np.arange(len(metrics)) + w * (len(tests) - 1) / 2, [l for _, l in metrics])
     ax.set_ylim(0.5, 1.0)
     ax.set_ylabel("score")
     n = load(f"{next(iter(tests.values()))}/summary.json")["primary"]
-    ax.set_title(f"Held-out test split: {n['n_images']} images, {n['n_gt_objects']:,} nuclei (95% bootstrap CI)", fontsize=10)
-    ax.legend(frameon=False, ncol=len(tests), loc="lower right")
+    ax.set_title(f"Held-out test split: {n['n_images']} images, {n['n_gt_objects']:,} nuclei", fontsize=10, pad=24)
+    ax.legend(frameon=False, ncol=len(tests), loc="lower center", bbox_to_anchor=(0.5, 1.0), fontsize=9)
+    ax.text(0, -0.17, "Error bars: 95% image-level bootstrap CI (none computed for F1 IoU .50–.95). "
+            "D = Cellpose, external model whose training data included BBBC039.", transform=ax.transAxes, fontsize=7.5)
     fig.savefig(OUT / "fig1_test_metrics.png")
     plt.close(fig)
 
@@ -103,7 +107,7 @@ def main():
             ax.set_xlabel("severity (0 = none)")
         axs[0].set_ylabel("F1 (IoU ≥ 0.5)")
         axs[-1].legend(frameon=False)
-        fig.suptitle("Robustness to controlled perturbations (validation images)", fontsize=10)
+        fig.suptitle("Robustness to controlled perturbations (validation images)", fontsize=10, y=1.04)
         fig.savefig(OUT / "fig4_robustness.png")
         plt.close(fig)
 

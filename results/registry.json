@@ -1,0 +1,53 @@
+{
+  "test_runs": {
+    "A \u00b7 A_otsu_cc": "results/20261128-163553_A_otsu_cc_test_83298764",
+    "B \u00b7 B_watershed": "results/20261128-163721_B_watershed_test_8eabf069",
+    "C \u00b7 C_optimized": "results/20261128-163918_C_optimized_test_9f322420",
+    "D \u00b7 D_cellpose_nuclei": "results/20261128-173432_D_cellpose_nuclei_test_19f8e396"
+  },
+  "test_runs_all": {
+    "A \u00b7 A_otsu_cc": [
+      "results/20261128-163553_A_otsu_cc_test_83298764"
+    ],
+    "B \u00b7 B_watershed": [
+      "results/20261128-163721_B_watershed_test_8eabf069"
+    ],
+    "C \u00b7 C_optimized": [
+      "results/20261128-163918_C_optimized_test_9f322420"
+    ],
+    "D \u00b7 D_cellpose_nuclei": [
+      "results/20261128-173432_D_cellpose_nuclei_test_19f8e396"
+    ]
+  },
+  "validation_runs": {
+    "A \u00b7 A_otsu_cc": "results/20261128-161437_A_otsu_cc_validation_83c3e0bf",
+    "B \u00b7 B_watershed": "results/20261128-161608_B_watershed_validation_43888450",
+    "C \u00b7 C_optimized": "results/20261128-161803_C_optimized_validation_33351311"
+  },
+  "comparisons": {
+    "A_otsu_cc_vs_B_watershed_test": "results/comparisons/A_otsu_cc_vs_B_watershed_test",
+    "A_otsu_cc_vs_B_watershed_test_sens": "results/comparisons/A_otsu_cc_vs_B_watershed_test_sens",
+    "A_otsu_cc_vs_B_watershed_validation": "results/comparisons/A_otsu_cc_vs_B_watershed_validation",
+    "A_otsu_cc_vs_C_optimized_test": "results/comparisons/A_otsu_cc_vs_C_optimized_test",
+    "A_otsu_cc_vs_C_optimized_test_sens": "results/comparisons/A_otsu_cc_vs_C_optimized_test_sens",
+    "A_otsu_cc_vs_C_optimized_validation": "results/comparisons/A_otsu_cc_vs_C_optimized_validation",
+    "B_watershed_vs_C_optimized_test": "results/comparisons/B_watershed_vs_C_optimized_test",
+    "B_watershed_vs_C_optimized_test_sens": "results/comparisons/B_watershed_vs_C_optimized_test_sens",
+    "B_watershed_vs_C_optimized_validation": "results/comparisons/B_watershed_vs_C_optimized_validation",
+    "C_optimized_vs_D_cellpose_test_REFERENCE_possibly_contaminated": "results/comparisons/C_optimized_vs_D_cellpose_test_REFERENCE_possibly_contaminated"
+  },
+  "morphology": {
+    "A \u00b7 A_otsu_cc": "results/20261128-163553_A_otsu_cc_test_83298764/morphology/accuracy.json",
+    "B \u00b7 B_watershed": "results/20261128-163721_B_watershed_test_8eabf069/morphology/accuracy.json",
+    "C \u00b7 C_optimized": "results/20261128-163918_C_optimized_test_9f322420/morphology/accuracy.json",
+    "D \u00b7 D_cellpose_nuclei": "results/20261128-173432_D_cellpose_nuclei_test_19f8e396/morphology/accuracy.json"
+  },
+  "robustness": "results/robustness_20261128-171356",
+  "ablation": "results/ablation_C_validation_20261128-163519",
+  "tuning": "results/tuning_C_20261128-152158",
+  "timing": "results/timing_20261128-172537.json",
+  "audit": {
+    "BBBC039": "results/audit_bbbc039/audit.json",
+    "TXL-PBC": "results/audit_txlpbc/audit.json"
+  }
+}

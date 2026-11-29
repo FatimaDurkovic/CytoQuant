@@ -64,11 +64,14 @@ def main():
                          **{f"AP50_{c}": v["AP50"] for c, v in r["per_class"].items()}}
     rng = np.random.default_rng(0)
     boots = []
+    g_by = {s: d for s, d in gt.groupby("image")}
+    p_by = {s: d for s, d in pr.groupby("image")}
+    empty_g, empty_p = gt.iloc[:0], pr.iloc[:0]
     for _ in range(a.n_boot):
         pick = rng.choice(stems, len(stems), replace=True)
         # re-label resampled images so duplicates count as separate images
-        gg = pd.concat([gt[gt.image == s].assign(image=f"{s}#{i}") for i, s in enumerate(pick)])
-        pp = pd.concat([pr[pr.image == s].assign(image=f"{s}#{i}") for i, s in enumerate(pick)])
+        gg = pd.concat([g_by.get(s, empty_g).assign(image=f"{s}#{i}") for i, s in enumerate(pick)])
+        pp = pd.concat([p_by.get(s, empty_p).assign(image=f"{s}#{i}") for i, s in enumerate(pick)])
         boots.append(evaluate(gg, pp, T.CLASSES)["mAP50"])
     out = ROOT / "results" / f"txlpbc_detection_{a.split}_{datetime.now():%Y%m%d-%H%M%S}"
     out.mkdir(parents=True)
