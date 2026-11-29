@@ -71,7 +71,8 @@ export async function render(app) {
       <figcaption id="fig0" class="caption" style="margin-left:14%">Fig. 0 — Ground-truth nuclear contours, BBBC039 test specimen ${hero.stem.replace("IXMtest_", "").slice(0, 6)} (n = ${hero.polys.length}). Labels give polygon area. Pigment fields are decorative and encode no measurement.</figcaption></figure>
     <h1 class="display h-xl" style="grid-column:1/10;grid-row:3;padding:0 0 18px 10px;position:relative;z-index:2;margin-top:-1.1em">Making the<br>microscopic<br>measurable.</h1>
     <p class="lede" style="grid-column:1/6;grid-row:4;padding:0 14px 36px">CytoQuant investigates computational methods for detecting, segmenting and quantifying biological structures through reproducible scientific analysis.</p>
-    <div style="grid-column:9/13;grid-row:4;align-self:end;padding:0 14px 36px" class="meta">Index of the research instrument ↓</div>
+    <div style="grid-column:9/13;grid-row:4;align-self:end;padding:0 14px 36px" class="small">First visit? <button class="btn" data-guide-open style="margin-top:8px;padding:8px 12px">Open the guide</button>
+      <span class="meta" style="display:block;margin-top:8px">Short, page-by-page instructions. Index of the research instrument below ↓</span></div>
   </section>
   <section class="acc" aria-label="Research index">${SECTIONS.map(([n, t, r, s]) => `
     <div class="acc-row" data-r="${r}" data-open="false">

@@ -126,6 +126,17 @@ table.data tr.em td { background: rgba(200, 230, 91, .28); }
 .obj { vector-effect: non-scaling-stroke; fill: transparent; cursor: pointer; }
 .legend-sw { display: inline-block; width: 22px; height: 0; border-top: 2px solid; vertical-align: middle; margin-right: 6px; }
 
+/* ---------- guide (mini tutorial) ---------- */
+#guide { position: fixed; top: 64px; right: 0; bottom: 0; border-top: 1px solid var(--ink); width: min(400px, 100vw); z-index: 80; background: var(--paper);
+  border-left: 1px solid var(--ink); display: flex; flex-direction: column; animation: guide-in .3s ease both; }
+#guide[hidden] { display: none; }
+@keyframes guide-in { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+body.guide-open main, body.guide-open footer { margin-right: 400px; }
+.guide-flash { outline: 2px solid var(--acid) !important; outline-offset: 3px; box-shadow: 0 0 0 6px rgba(200, 230, 91, .35); transition: outline-color .3s; }
+.nav-links button.guide { border: 0; border-left: 1px solid var(--ink); background: transparent; padding: 0 18px; font: 400 12px/1 var(--sans); letter-spacing: .12em; cursor: pointer; }
+.nav-links button.guide:hover, body.guide-open .nav-links button.guide { background: var(--acid); }
+@media (max-width: 900px) { body.guide-open main, body.guide-open footer { margin-right: 0; } .nav-links button.guide { flex: 1; padding: 10px 4px; font-size: 10px; } }
+
 /* ---------- utilities ---------- */
 .pad-x { padding-left: 14px; padding-right: 14px; }
 .stack > * + * { margin-top: 10px; }

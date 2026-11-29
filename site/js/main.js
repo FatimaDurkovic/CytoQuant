@@ -1,4 +1,5 @@
 import { mark } from "./symbols.js";
+import { initGuide, renderGuide } from "./guide.js";
 
 const ROUTES = {
   "": () => import("./pages/home.js"),
@@ -18,7 +19,7 @@ document.getElementById("nav").innerHTML = `
   <nav class="nav-bar" aria-label="Primary">
     <a class="wordmark" href="#/" aria-label="CytoQuant home">${mark(20)}<span>CYTOQUANT</span>
       <span class="sub">Computational Microscopy /<br>Independent Research</span></a>
-    <div class="nav-links">${NAV.map(([l, r]) => `<a href="#/${r}" data-r="${r}">${l}</a>`).join("")}</div>
+    <div class="nav-links">${NAV.map(([l, r]) => `<a href="#/${r}" data-r="${r}">${l}</a>`).join("")}<button class="guide" id="guide-btn" data-guide-open aria-controls="guide">GUIDE</button></div>
   </nav>`;
 
 document.getElementById("foot").innerHTML = `
@@ -28,8 +29,11 @@ document.getElementById("foot").innerHTML = `
     <div style="grid-column:8/13" class="pad-x"><p class="mono muted">Research and educational software. Not clinically validated, not a diagnostic device. Measurements in pixels; no spatial calibration. Results marked “verified” are read from saved benchmark files; anything else is labelled.</p></div>
   </div>`;
 
+const routeKey = () => location.hash.replace(/^#\/?/, "").split("?")[0];
+initGuide(routeKey);
+
 async function route() {
-  const key = location.hash.replace(/^#\/?/, "").split("?")[0];
+  const key = routeKey();
   const load = ROUTES[key] || ROUTES[""];
   document.querySelectorAll(".nav-links a").forEach((a) => {
     const r = a.dataset.r;
@@ -43,6 +47,7 @@ async function route() {
     app.innerHTML = "";
     await mod.render(app);
     app.classList.remove("fade-in"); void app.offsetWidth; app.classList.add("fade-in");
+    renderGuide(key);
   } catch (e) {
     app.innerHTML = `<div class="page-head pad-x"><p class="h-m">This page could not load its data.</p><p class="mono muted">${e.message}</p></div>`;
     console.error(e);
