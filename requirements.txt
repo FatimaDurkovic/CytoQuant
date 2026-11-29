@@ -9,7 +9,6 @@ colorama==0.4.6
 contourpy==1.4.0
 cycler==0.12.1
 # Editable Git install with no remote (cytoquant==0.0.1)
--e c:\users\fdurk\projectcyto
 et_xmlfile==2.0.0
 fonttools==4.69.1
 h11==0.16.0
