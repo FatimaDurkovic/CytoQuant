@@ -112,3 +112,47 @@ def evaluate(gt: pd.DataFrame, pred: pd.DataFrame, classes: dict[int, str], scor
     res["mAP50_95"] = float(np.nanmean([v["AP50_95"] for v in pcs]))
     res["classes_excluded_no_gt"] = [k for k, v in res["per_class"].items() if v["n_gt"] == 0]
     return res
+
+
+# ---- fast path for bootstrap: matches depend only on each image, so compute them once ----
+def precompute_matches(gt: pd.DataFrame, pred: pd.DataFrame, classes: dict[int, str]) -> dict:
+    """{(image, cls): (scores[n_pred], tp[n_pred, n_thr], n_gt)} — reusable across bootstrap resamples."""
+    out = {}
+    g_by = {k: v for k, v in gt.groupby(["image", "cls"])}
+    p_by = {k: v for k, v in pred.groupby(["image", "cls"])}
+    for key in set(g_by) | set(p_by):
+        if key[1] not in classes:
+            continue
+        g = g_by.get(key)
+        p = p_by.get(key)
+        gb = g[["x1", "y1", "x2", "y2"]].to_numpy(float) if g is not None else np.zeros((0, 4))
+        if p is None:
+            out[key] = (np.zeros(0), np.zeros((0, len(IOU_THRESHOLDS)), bool), len(gb))
+            continue
+        s = p.score.to_numpy(float)
+        pb = p[["x1", "y1", "x2", "y2"]].to_numpy(float)
+        tp = np.stack([match_image(gb, pb, s, t) for t in IOU_THRESHOLDS], axis=1)
+        out[key] = (s, tp, len(gb))
+    return out
+
+
+def map_from_matches(matches: dict, images: list, classes: dict[int, str]) -> dict:
+    """mAP50 and mAP50-95 for a (possibly resampled, with repeats) list of images."""
+    res = {}
+    for c, name in classes.items():
+        S, TP, n_gt = [], [], 0
+        for im in images:
+            m = matches.get((im, c))
+            if m is None:
+                continue
+            S.append(m[0]); TP.append(m[1]); n_gt += m[2]
+        if n_gt == 0:
+            res[name] = (float("nan"), float("nan"))
+            continue
+        s = np.concatenate(S) if S else np.zeros(0)
+        tp = np.concatenate(TP) if TP else np.zeros((0, len(IOU_THRESHOLDS)), bool)
+        o = np.argsort(-s, kind="stable")
+        aps = [average_precision(tp[o, k], n_gt) for k in range(len(IOU_THRESHOLDS))]
+        res[name] = (aps[0], float(np.mean(aps)))
+    return {"mAP50": float(np.nanmean([v[0] for v in res.values()])),
+            "mAP50_95": float(np.nanmean([v[1] for v in res.values()])), "per_class": res}

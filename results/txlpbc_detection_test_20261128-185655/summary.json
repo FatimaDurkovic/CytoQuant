@@ -1,0 +1,109 @@
+{
+  "dataset": "TXL-PBC (github master, sha256 26c7fe6b)",
+  "split": "test",
+  "n_images": 126,
+  "n_gt_boxes": 1881,
+  "detector": "PBC_classical 1.0.0",
+  "config_file": "configs/frozen/pbc_detector.yaml",
+  "config_sha256": "4ac1a0660793467151285afc6165df19191472ead11f4cd0516a13325e04c128",
+  "params": {
+    "purple_thr": 0.08,
+    "purple_dark": 0.7,
+    "wbc_area_r2": 0.5,
+    "plt_min_r2": 0.1,
+    "wbc_expand": 1.25,
+    "plt_expand": 1.5,
+    "rbc_min_dist": 0.6,
+    "rbc_min_area_r2": 1.2,
+    "rbc_max_area_r2": 12.0,
+    "purple_dilate_r": 0.5
+  },
+  "per_class": {
+    "WBC": {
+      "n_gt": 133,
+      "n_pred": 205,
+      "AP50": 0.5521503248481038,
+      "AP50_95": 0.24724935582593047,
+      "tp": 78,
+      "fp": 36,
+      "fn": 55,
+      "precision": 0.6842105263157895,
+      "recall": 0.5864661654135338
+    },
+    "RBC": {
+      "n_gt": 1699,
+      "n_pred": 1317,
+      "AP50": 0.5045990111940112,
+      "AP50_95": 0.2537986821341221,
+      "tp": 942,
+      "fp": 361,
+      "fn": 757,
+      "precision": 0.7229470452801228,
+      "recall": 0.5544437904649794
+    },
+    "Platelet": {
+      "n_gt": 49,
+      "n_pred": 185,
+      "AP50": 0.07526603279939674,
+      "AP50_95": 0.03798353187749638,
+      "tp": 18,
+      "fp": 161,
+      "fn": 31,
+      "precision": 0.1005586592178771,
+      "recall": 0.3673469387755102
+    }
+  },
+  "iou_thresholds": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "score_threshold": 0.5,
+  "mAP50": 0.37733845628050394,
+  "mAP50_95": 0.17967718994584966,
+  "classes_excluded_no_gt": [],
+  "mAP50_ci95": [
+    0.3342798611429709,
+    0.44560918337971456
+  ],
+  "ci_method": "percentile bootstrap over images, n=1000, seed 0",
+  "by_source": {
+    "BCCD": {
+      "n_images": 18,
+      "mAP50": 0.5965979678051945,
+      "AP50_WBC": 0.9343408025013029,
+      "AP50_RBC": 0.49909028514552406,
+      "AP50_Platelet": 0.3563628157687564
+    },
+    "BCDD": {
+      "n_images": 14,
+      "mAP50": 0.7470524799791282,
+      "AP50_WBC": 0.8705799151343707,
+      "AP50_RBC": 0.6235250448238856,
+      "AP50_Platelet": NaN
+    },
+    "PBC": {
+      "n_images": 50,
+      "mAP50": 0.39347053133796234,
+      "AP50_WBC": 0.8246836060875815,
+      "AP50_RBC": 0.31975242771484,
+      "AP50_Platelet": 0.03597556021146562
+    },
+    "Raabin-WBC": {
+      "n_images": 44,
+      "mAP50": 0.2339725340640392,
+      "AP50_WBC": 0.0,
+      "AP50_RBC": 0.7019176021921176,
+      "AP50_Platelet": 0.0
+    }
+  },
+  "s_per_image_mean": 0.25065028967357994,
+  "note": "classical heuristic detector; confidence scores are plausibility rankings, not probabilities"
+}

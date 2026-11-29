@@ -1,0 +1,12 @@
+# FROZEN 2026-11-28 before any TXL-PBC test evaluation. Source: configs/pbc_detector.yaml (sha256 df4470276f22); val mAP50 0.412.
+params:
+  purple_thr: 0.08
+  purple_dark: 0.7
+  wbc_area_r2: 0.5
+  plt_min_r2: 0.1
+  wbc_expand: 1.25
+  plt_expand: 1.5
+  rbc_min_dist: 0.6
+  rbc_min_area_r2: 1.2
+  rbc_max_area_r2: 12.0
+  purple_dilate_r: 0.5

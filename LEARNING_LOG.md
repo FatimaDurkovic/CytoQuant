@@ -167,3 +167,14 @@ Image A12 contains clusters of small, bright fragments. Hoechst binds DNA; conde
 viability stain or compound label.
 - Exercise: look up the nuclear morphology of apoptosis (pyknosis, karyorrhexis) and compare it with
   `reports/figures/*_A12_s7_*.png`.
+
+## 4. Phase 6: blood-cell detection (TXL-PBC)
+- Bounding boxes ≠ masks: they say *where* a cell is, not its exact shape, so they're scored with AP and mAP,
+  never Dice.
+- Our colour rules (purple = nucleus, pink = RBC) worked on 3 of 4 image sources (WBC AP 0.83–0.93) but scored
+  0.000 on Raabin-WBC. Lesson: rules tuned on pooled data can fail completely on one subgroup. Always report
+  results per source or per subgroup.
+- Exercise: open two test images, one from PBC and one from Raabin-WBC (source names are in
+  `results/audit_txlpbc/metadata_file.csv`), and compare how purple the WBC nuclei look. What would stain
+  normalization change?
+- Interview Q: "Why not just train YOLO?" (Compute constraints, honest validation, and what you'd need.)

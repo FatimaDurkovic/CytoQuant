@@ -12,11 +12,11 @@ _Last updated: 2026-11-28_
 | 0 Discovery and audit | ✅ BBBC039 + TXL-PBC audited (DATASET_AUDIT.md) |
 | 1 MVP pipeline + metrics | ✅ |
 | 2 Algorithm development | ✅ B (fixed), C (tuned on training, 61 trials), validation comparisons, ablation |
-| 3 Scientific validation | ✅ frozen configs (`configs/frozen/`, commit c72e9be), single test run each, comparisons, morphology, failure analysis, robustness; timing in progress |
-| 4 Streamlit app | code written; to be verified in the browser |
-| 5 Cellpose reference | environment ready (Cellpose 3.1.1.3, CPU); contamination documented; runs pending |
-| 6 TXL-PBC detection | audit, metrics and classical detector written; tuning/evaluation pending |
-| 7 Portfolio | README written; report, figures and achievements pending |
+| 3 Scientific validation | ✅ frozen configs (`configs/frozen/`, commit c72e9be), single test run each, comparisons, morphology, failure analysis, robustness, timing |
+| 4 Streamlit app | ✅ all 6 pages verified in browser; bound to localhost |
+| 5 Cellpose reference | ✅ test F1 0.945, possibly contaminated (trained on BBBC039) |
+| 6 TXL-PBC detection | ✅ classical baseline: test mAP@0.5 0.377 (CI 0.334–0.446); fails on Raabin-WBC WBCs |
+| 7 Portfolio | ✅ README, technical report, failure analysis, 5 figures, 7 verified statements. Owner: set git identity, review, push |
 
 ## Key results — held-out TEST split (50 images, 5,720 GT nuclei; each frozen config run once)
 | Algorithm | Precision | Recall | F1 @0.5 | F1 @.50–.95 | Dice | Count MAE | Bias |
@@ -36,11 +36,10 @@ Paired comparisons (`results/comparisons/*_test*`):
 5. The worst test image (A12) contains clusters of small fragments, consistent with fragmented/condensed nuclei, which all classical methods merge (reports/failure_analysis.md).
 6. One empty validation image changes the baseline's validation story entirely (A: F1 0.54 on validation vs 0.76 on test).
 
-## Pending
-- Timing benchmark (running) → registry → figures → achievements
-- Cellpose on test (and validation), scored by the same code; reported as a possibly contaminated reference
-- TXL-PBC: tune on train subset → val check → freeze → test once
-- Verify the app in the browser; technical report; final commit
+## Remaining for the owner
+- Do the LEARNING_LOG exercises and read reports/technical_report.md until you can explain every number.
+- Set your git identity and rewrite the placeholder author before pushing (see final message).
+- Optional future work: tune C on perturbed training data; stain normalization for TXL-PBC; a GPU-trained detector.
 
 ## Technical blockers / incidents
 - 2026-11-28: the machine ran out of memory (commit limit) during tuning, while other programs, a PyTorch install and another project's

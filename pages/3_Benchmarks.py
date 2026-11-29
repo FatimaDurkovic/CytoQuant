@@ -101,6 +101,18 @@ if reg.get("ablation"):
     st.dataframe(ab.style.format(precision=4), width="stretch", hide_index=True)
     st.markdown(source(f"{reg['ablation']}/ablation.csv"), unsafe_allow_html=True)
 
+if reg.get("txlpbc_detection"):
+    st.subheader("Secondary task: TXL-PBC blood-cell detection (bounding boxes, test split)")
+    d = load_json(f"{reg['txlpbc_detection']}/summary.json")
+    st.markdown(note(f"Separate task — boxes, not masks. Classical detector, frozen config, run once. "
+                     f"mAP@0.5 = <b>{d['mAP50']:.3f}</b> (95% CI {d['mAP50_ci95'][0]:.3f}–{d['mAP50_ci95'][1]:.3f}), "
+                     f"mAP@[.5:.95] = {d['mAP50_95']:.3f}; {d['n_images']} images, {d['n_gt_boxes']} boxes."),
+                unsafe_allow_html=True)
+    c1, c2 = st.columns(2)
+    c1.dataframe(pd.DataFrame(d["per_class"]).T.style.format(precision=3), width="stretch")
+    c2.dataframe(pd.DataFrame(d["by_source"]).T.style.format(precision=3), width="stretch")
+    st.markdown(source(f"{reg['txlpbc_detection']}/summary.json"), unsafe_allow_html=True)
+
 with st.expander("Algorithm configurations (frozen)"):
     for algo, run in sorted(reg["test_runs"].items()):
         s = load_json(f"{run}/summary.json")

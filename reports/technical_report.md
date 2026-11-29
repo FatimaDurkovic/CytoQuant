@@ -173,7 +173,37 @@ k = 5 alone, F1 recovers (0.914 vs 0.778 for frozen C on the diagnostic image).
 merges increase with density.
 
 ## 10. Secondary task: TXL-PBC blood-cell detection
-_See §10 addendum below (filled after the detector run)._
+A separate **bounding-box** task (never mixed with segmentation metrics). We used a classical, interpretable detector
+(`src/cytoquant/detection/classical_pbc.py`):
+- *Cells:* green-channel Otsu threshold.
+- *Stained nuclei:* a purple index (B − R): WBC nuclei and platelets stain purple, RBCs pink.
+- *Scale:* typical cell radius estimated per image from component areas. The four sources differ about 2× in
+  magnification, and this estimator was compared against ground-truth box sizes on training images only.
+- *Detection:* large purple blobs become WBCs (box expanded to include cytoplasm), small purple blobs become
+  platelets, and RBCs are found by distance-transform watershed on the remaining cell mask.
+- *Scores:* heuristic plausibility scores, used only to rank detections for AP.
+
+**Why not deep learning?** A YOLO-type detector would very likely do better, but training it on this laptop (no CUDA
+GPU; memory exhausted twice during this project) would take many hours per run, leaving no room for honest
+validation. It is listed as future work.
+
+**Protocol:** a 30-trial seeded random search on a fixed 300-image training subset (objective mAP@0.5: defaults
+0.298, selected configuration 0.362), a single validation check (mAP@0.5 0.412, 95% CI 0.373–0.463), no changes
+after validation, frozen config, and one test run.
+
+**Test results** (126 images, 1,881 boxes; run `txlpbc_detection_test_20261128-185655`): **mAP@0.5 0.377
+(95% CI 0.334–0.446), mAP@[.5:.95] 0.180.** Per class at IoU 0.5 (operating point: score ≥ 0.5):
+| Class | GT boxes | AP50 | AP50:95 | Precision | Recall |
+|---|---|---|---|---|---|
+| WBC | 133 | 0.552 | 0.247 | 0.684 | 0.586 |
+| RBC | 1,699 | 0.505 | 0.254 | 0.723 | 0.554 |
+| Platelet | 49 | 0.075 | 0.038 | 0.101 | 0.367 |
+
+**By source** (mAP@0.5 / WBC AP50): BCCD 0.597 / 0.934; BCDD 0.747 / 0.871; PBC 0.393 / 0.825;
+**Raabin-WBC 0.234 / 0.000**. The colour-and-size rules work for WBCs in three sources but fail completely on
+Raabin-WBC, whose staining and magnification differ. That is a clear example of hand-designed rules not transferring
+across acquisition sources. Platelets (small, rare: 49 test boxes) are essentially not detected reliably. These
+results are a transparent baseline, not a competitive detector.
 
 ## 11. Failure analysis
 Summary of reports/failure_analysis.md:
@@ -219,7 +249,7 @@ B (or D, if contamination is not a concern). For noisy or low-contrast acquisiti
 3. Shape-aware or learned separation (e.g. star-convex polygons [12]) for fragment clusters.
 4. Evaluate on a nuclear dataset not included in Cellpose's training data, for a clean comparison with D.
 5. Validate across plates and cell lines, and add calibrated (µm) morphology.
-6. TXL-PBC: train a detector (e.g. YOLO-family) with GPU access.
+6. TXL-PBC: train a detector (e.g. YOLO-family) with GPU access, evaluate per source, and add stain normalization so the colour rules transfer to Raabin-WBC.
 
 ## 15. References
 1. Otsu N. A threshold selection method from gray-level histograms. *IEEE Trans Syst Man Cybern.* 1979;9(1):62–66.

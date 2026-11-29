@@ -50,3 +50,21 @@ def test_wrong_class_is_not_a_match():
     r = evaluate(gt, pred, CLS)
     assert r["per_class"]["WBC"]["AP50"] == 0.0 and r["per_class"]["WBC"]["fn"] == 1
     assert r["classes_excluded_no_gt"] == ["RBC"]
+
+
+def test_fast_path_matches_reference_evaluate():
+    from cytoquant.detection.metrics import map_from_matches, precompute_matches
+    rng = np.random.default_rng(0)
+    g_rows, p_rows = [], []
+    for im in "abcd":
+        for _ in range(6):
+            c = int(rng.integers(0, 2)); x, y = rng.uniform(0, 80, 2)
+            g_rows.append([im, c, x, y, x + 15, y + 15])
+            if rng.random() < 0.8:
+                d = rng.normal(0, 3, 2)
+                p_rows.append([im, c, x + d[0], y + d[1], x + d[0] + 15, y + d[1] + 15, rng.random()])
+        p_rows.append([im, 0, 0, 0, 10, 10, rng.random()])  # a false positive per image
+    gt, pr = df(g_rows), df(p_rows, score=True)
+    ref = evaluate(gt, pr, CLS)
+    fast = map_from_matches(precompute_matches(gt, pr, CLS), list("abcd"), CLS)
+    assert fast["mAP50"] == pytest.approx(ref["mAP50"]) and fast["mAP50_95"] == pytest.approx(ref["mAP50_95"])

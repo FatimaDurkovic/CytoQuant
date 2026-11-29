@@ -25,7 +25,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from cytoquant.benchmarking.environment import snapshot  # noqa: E402
 from cytoquant.detection import classical_pbc as D  # noqa: E402
 from cytoquant.detection import txlpbc as T  # noqa: E402
-from cytoquant.detection.metrics import evaluate  # noqa: E402
+from cytoquant.detection.metrics import evaluate, map_from_matches, precompute_matches  # noqa: E402
 
 DATA_ROOT = ROOT / "datasets" / "extracted" / "TXL-PBC_repo" / "TXL-PBC"
 
@@ -63,16 +63,11 @@ def main():
         by_source[so] = {"n_images": len(ims), "mAP50": r["mAP50"],
                          **{f"AP50_{c}": v["AP50"] for c, v in r["per_class"].items()}}
     rng = np.random.default_rng(0)
-    boots = []
-    g_by = {s: d for s, d in gt.groupby("image")}
-    p_by = {s: d for s, d in pr.groupby("image")}
-    empty_g, empty_p = gt.iloc[:0], pr.iloc[:0]
-    for _ in range(a.n_boot):
-        pick = rng.choice(stems, len(stems), replace=True)
-        # re-label resampled images so duplicates count as separate images
-        gg = pd.concat([g_by.get(s, empty_g).assign(image=f"{s}#{i}") for i, s in enumerate(pick)])
-        pp = pd.concat([p_by.get(s, empty_p).assign(image=f"{s}#{i}") for i, s in enumerate(pick)])
-        boots.append(evaluate(gg, pp, T.CLASSES)["mAP50"])
+    # bootstrap over images: matches depend only on each image, so precompute once and resample
+    # (equivalence with evaluate() is tested in tests/test_detection_metrics.py)
+    matches = precompute_matches(gt, pr, T.CLASSES)
+    boots = [map_from_matches(matches, list(rng.choice(stems, len(stems), replace=True)), T.CLASSES)["mAP50"]
+             for _ in range(a.n_boot)]
     out = ROOT / "results" / f"txlpbc_detection_{a.split}_{datetime.now():%Y%m%d-%H%M%S}"
     out.mkdir(parents=True)
     pr.to_csv(out / "predictions.csv", index=False)

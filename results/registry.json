@@ -49,5 +49,6 @@
   "audit": {
     "BBBC039": "results/audit_bbbc039/audit.json",
     "TXL-PBC": "results/audit_txlpbc/audit.json"
-  }
+  },
+  "txlpbc_detection": "results/txlpbc_detection_test_20261128-185655"
 }
