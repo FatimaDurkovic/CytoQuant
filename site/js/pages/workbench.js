@@ -24,13 +24,13 @@ export async function render(app) {
   app.innerHTML = `
   <div class="g12 page-head"><div style="grid-column:1/8" class="pad-x"><p class="kicker">01 / Image workbench</p><h1 class="display h-l">Specimen workbench</h1></div>
     <p style="grid-column:9/13;align-self:end" class="pad-x small muted">Results shown are the saved outputs of each frozen configuration on the held-out test split. Parameter edits are recorded but cannot be executed in this static prototype.</p></div>
-  <div class="g12 rule-t rule-b" style="align-items:stretch">
-    <aside style="grid-column:1/4;border-right:1px solid #181818" aria-label="Specimen index">
+  <div class="g12 rule-t rule-b" style="align-items:start">
+    <aside class="wb-side" style="grid-column:1/4;border-right:1px solid #181818" aria-label="Specimen index">
       <div class="cell hair-b"><label class="meta" for="ds">Dataset</label><br>
         <select id="ds" class="under" style="width:100%"><option>BBBC039 v1 — held-out test split</option><option disabled>TXL-PBC — detection task (see Dataset archive)</option></select></div>
       <ol id="catalog" style="list-style:none;margin:0;padding:0"></ol>
     </aside>
-    <section style="grid-column:4/10;border-right:1px solid #181818" aria-label="Specimen viewport">
+    <section id="wb-center" style="grid-column:4/10;border-right:1px solid #181818" aria-label="Specimen viewport">
       <div class="cell hair-b" style="display:flex;gap:14px;align-items:center;justify-content:space-between">
         <div class="seg" role="group" aria-label="Display mode" id="modes" style="flex:0 0 62%">
           ${[["original", "Original"], ["seg", "Segmentation"], ["gt", "Ground truth"], ["errors", "Errors"]].map(([k, l]) => `<button data-m="${k}" aria-pressed="${k === mode}">${l}</button>`).join("")}</div>
@@ -42,7 +42,7 @@ export async function render(app) {
         <div class="field" style="border:0;padding:0"><label for="ct">Contrast</label><output id="ctv">100%</output><input id="ct" type="range" min="0.5" max="2.5" step="0.05" value="1"></div></div>
       <div class="cell hair-t" id="legend"></div>
     </section>
-    <aside style="grid-column:10/13" aria-label="Processing controls">
+    <aside class="wb-side" style="grid-column:10/13" aria-label="Processing controls">
       <div class="cell hair-b"><p class="meta">Pipeline</p><div id="algos"></div></div>
       <div class="cell" id="ctrls"></div>
       <div class="cell"><button class="btn solid" id="run" style="width:100%;justify-content:space-between;padding:14px">Run analysis <span>▸</span></button>
@@ -55,10 +55,10 @@ export async function render(app) {
   </div>`;
 
   const cat = app.querySelector("#catalog");
-  cat.innerHTML = specs.map((s) => `<li><button data-s="${s.short}" class="catrow" style="all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:38px 64px 1fr;gap:10px;width:100%;padding:10px 14px;border-bottom:1px solid #B6B5AC">
+  cat.innerHTML = specs.map((s) => `<li><button data-s="${s.short}" class="catrow" style="all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:26px 56px 1fr;gap:8px;width:100%;padding:8px 12px;border-bottom:1px solid #B6B5AC">
       <span class="mono">${String(specs.indexOf(s) + 1).padStart(2, "0")}</span>
-      <img src="assets/img/thumb_${s.short}.png" alt="" width="64" height="48" style="filter:grayscale(1)">
-      <span><span style="display:block;font-size:13px">BBBC039 / ${specNo(s.index)}</span><span class="meta">${s.short.split("_w")[0]} · ${s.gt} nuclei annotated<br>${s.w} × ${s.h} px · ${s.dtype}, ${s.max <= 4095 ? "12-bit data" : ""}${s.saturated ? " · saturated px" : ""}</span></span></button></li>`).join("");
+      <img src="assets/img/thumb_${s.short}.png" alt="" width="56" height="42" style="filter:grayscale(1)">
+      <span><span style="display:block;font-size:13px">BBBC039 / ${specNo(s.index)}</span><span class="meta">${s.short.split("_w")[0]} · ${s.gt} nuclei<br>${s.w}×${s.h} px · 12-bit${s.saturated ? " · saturated" : ""}</span></span></button></li>`).join("");
 
   const vp = new Viewer(app.querySelector("#vp"), { w: cur.w, h: cur.h, src: `assets/img/spec_${cur.short}.png`, onSelect: (t) => select(t ? +t.dataset.oid : null, t?.dataset.layer) });
 
@@ -157,5 +157,9 @@ export async function render(app) {
   app.querySelector("#run").addEventListener("click", () => {
     if (changed()) { status(`<b style="color:#181818">Not run.</b> Edited parameters can't be executed in the browser. Save them as a new config and run <code>scripts/run_benchmark.py</code> on the validation split; the viewport still shows the frozen result.`); return; }
     vp.svg.style.opacity = 0; setTimeout(() => { draw(); status(`Loaded saved result of pipeline ${algo} for BBBC039 / ${specNo(spec.index)}.`); }, 250); });
+  // side columns never run taller than the specimen column: they scroll inside its height (no dead space)
+  const center = app.querySelector("#wb-center"), sides = app.querySelectorAll(".wb-side");
+  const syncH = () => sides.forEach((a) => { const wide = innerWidth > 900; a.style.maxHeight = wide ? center.offsetHeight + "px" : ""; a.style.overflowY = wide ? "auto" : ""; });
+  new ResizeObserver(syncH).observe(center);
   algos(); controls(); status(); await load(cur);
 }

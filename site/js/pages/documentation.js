@@ -8,9 +8,10 @@ export async function render(app) {
     ["results", "Quantitative results"], ["figures", "Figures"], ["limitations", "Limitations"], ["references", "References"],
     ["repro", "Reproducibility"], ["achievements", "Verified achievements"],
   ];
-  const sec = (id, n, title, body, note = "") => `<section id="${id}" class="g12" style="padding:34px 0 10px;border-top:1px solid #B6B5AC">
-    <h2 style="grid-column:1/4" class="pad-x"><span class="mono">${String(n).padStart(2, "0")}</span><br><span class="h-m">${title}</span></h2>
-    <div style="grid-column:4/10" class="pad-x">${body}</div><aside style="grid-column:10/13" class="pad-x meta">${note}</aside></section>`;
+  // heading above the text (never squeezed into a narrow side column); margin notes sit beside the body
+  const sec = (id, n, title, body, note = "") => `<section id="${id}" class="doc-sec" style="padding:34px 0 10px;border-top:1px solid #B6B5AC">
+    <h2 class="pad-x" style="margin:0 0 16px"><span class="mono">${String(n).padStart(2, "0")}</span> <span class="h-m">${title}</span></h2>
+    <div class="doc-row"><div class="pad-x doc-body">${body}</div>${note ? `<aside class="pad-x meta doc-note">${note}</aside>` : ""}</div></section>`;
 
   app.innerHTML = `
   <div class="g12 page-head"><div style="grid-column:1/11" class="pad-x"><p class="kicker">08 / Research documentation — technical report, 2026-11-28 · not peer reviewed</p>
@@ -28,9 +29,9 @@ export async function render(app) {
     <p class="small">Matching: one-to-one Hungarian assignment on IoU, true positive at IoU ≥ 0.5. Split and merge errors use documented overlap fractions. Confidence intervals: percentile bootstrap over images, 2,000 resamples, paired for comparisons.</p>`, "Building blocks are established methods (Otsu 1979; Vincent & Soille 1991). CytoQuant's contribution is the evaluation framework and analysis.")}
   ${sec("design", 4, "Experimental design", `<ol class="small"><li>Audit both datasets from the files; pre-register a sensitivity analysis ignoring reference objects &lt; 30 px.</li><li>Develop on validation; tune C on training only.</li>
     <li>Compare and ablate on validation.</li><li>Freeze configurations (hashes in configs/frozen/SHA256SUMS.txt) and run each once on test; the benchmark script refuses the test split otherwise.</li><li>Robustness and timing on validation images, separate from the test benchmark.</li></ol>`)}
-  ${sec("results", 5, "Quantitative results", `<table class="data"><thead><tr><th>Pipeline</th><th class="n">Precision</th><th class="n">Recall</th><th class="n">F1</th><th class="n">F1 .50–.95</th><th class="n">Dice</th><th class="n">Count MAE</th></tr></thead><tbody>
-    ${["A", "B", "C", "D"].map((k) => { const p = R[k].primary; return `<tr${k === "C" ? ' class="em"' : ""}><td>${k}${k === "D" ? " (external)" : ""}</td><td class="n">${fmt(p.precision, 3)}</td><td class="n">${fmt(p.recall, 3)}</td><td class="n">${fmt(p.f1, 3)}</td><td class="n">${fmt(p["f1_mean_over_iou_0.50_0.95"], 3)}</td><td class="n">${fmt(p.fg_dice_image_mean, 3)}</td><td class="n">${fmt(p.count_mae, 2)}</td></tr>`; }).join("")}</tbody></table>
-    <p class="small" style="margin-top:12px">Complete tables, confidence intervals and paired comparisons: <a href="#/benchmarks">Quantitative benchmarks</a>. Secondary task (TXL-PBC detection): mAP@0.5 ${fmt(B.txlpbc.mAP50, 3)}.</p>`, ["A", "B", "C", "D"].map((k) => `${k}: ${R[k].run_id}`).join("<br>"))}
+  ${sec("results", 5, "Quantitative results", `<div style="overflow-x:auto"><table class="data"><thead><tr><th>Pipeline</th><th class="n">Precision</th><th class="n">Recall</th><th class="n">F1</th><th class="n">F1 .50–.95</th><th class="n">Dice</th><th class="n">Count MAE</th></tr></thead><tbody>
+    ${["A", "B", "C", "D"].map((k) => { const p = R[k].primary; return `<tr${k === "C" ? ' class="em"' : ""}><td>${k}${k === "D" ? " (external)" : ""}</td><td class="n">${fmt(p.precision, 3)}</td><td class="n">${fmt(p.recall, 3)}</td><td class="n">${fmt(p.f1, 3)}</td><td class="n">${fmt(p["f1_mean_over_iou_0.50_0.95"], 3)}</td><td class="n">${fmt(p.fg_dice_image_mean, 3)}</td><td class="n">${fmt(p.count_mae, 2)}</td></tr>`; }).join("")}</tbody></table></div>
+    <p class="small" style="margin-top:12px">Complete tables, confidence intervals and paired comparisons: <a href="#/benchmarks">Quantitative benchmarks</a>. Secondary task (TXL-PBC detection): mAP@0.5 ${fmt(B.txlpbc.mAP50, 3)}.</p>`, "Run IDs<br>" + ["A", "B", "C", "D"].map((k) => `${k}: ${R[k].run_id}`).join("<br>"))}
   ${sec("figures", 6, "Figures", `<figure style="margin:0"><img src="assets/img/fig1_test_metrics.png" alt="Bar chart of precision, recall, F1 and Dice per algorithm on the test split with confidence intervals" style="width:100%;border:1px solid #B6B5AC;background:#fff"><figcaption class="caption"><b>Figure 1.</b> Held-out test metrics with 95% bootstrap CIs.</figcaption></figure>
     <figure style="margin:22px 0 0"><img src="assets/img/fig4_robustness.png" alt="Line charts of F1 versus perturbation severity" style="width:100%;border:1px solid #B6B5AC;background:#fff"><figcaption class="caption"><b>Figure 2.</b> Robustness to controlled perturbations (validation images).</figcaption></figure>`)}
   ${sec("limitations", 7, "Limitations", `<ul class="small"><li>One cell line, stain, microscope and screen; splits share plates, so the test measures new wells, not new experiments.</li><li>No spatial calibration — measurements in pixels.</li>
@@ -48,7 +49,7 @@ export async function render(app) {
     <li>Bergstra J, Bengio Y. Random search for hyper-parameter optimization. J Mach Learn Res. 2012;13:281–305.</li>
     <li>Efron B, Tibshirani RJ. An Introduction to the Bootstrap. Chapman & Hall; 1993.</li></ol>`)}
   ${sec("repro", 9, "Reproducibility", `<p class="small">Python 3.12, pinned in requirements.txt; Cellpose in a separate environment (requirements-cellpose.txt). Each run stores its configuration, SHA-256 hash, software versions, hardware and git commit.</p>
-    <pre class="mono" style="background:#FAFAF7;border:1px solid #B6B5AC;padding:12px;overflow-x:auto">python scripts/audit_bbbc039.py datasets/extracted/BBBC039 results/audit_bbbc039
+    <pre class="mono" style="background:#FAFAF7;border:1px solid #B6B5AC;padding:12px;white-space:pre-wrap;overflow-wrap:anywhere">python scripts/audit_bbbc039.py datasets/extracted/BBBC039 results/audit_bbbc039
 python scripts/tune_algorithm_c.py --trials 60 --seed 0 --workers 3
 python scripts/run_benchmark.py --config configs/frozen/C.yaml --split test --final-test
 python scripts/build_registry.py

@@ -77,7 +77,7 @@ export async function render(app) {
   <section class="acc" aria-label="Research index">${SECTIONS.map(([n, t, r, s]) => `
     <div class="acc-row" data-r="${r}" data-open="false">
       <button class="acc-head" aria-expanded="false" aria-controls="acc-${r}" id="acc-h-${r}">
-        <span class="no">${n} /</span><span class="tt">${t}</span><span class="sym">${s}</span><span class="pm" aria-hidden="true">+</span></button>
+        <span class="no">${n} /</span><span class="tt">${t}</span><span class="pm" aria-hidden="true">+</span></button>
       <div class="acc-body" id="acc-${r}" role="region" aria-labelledby="acc-h-${r}"><div><div class="acc-inner" data-fill></div></div></div>
     </div>`).join("")}</section>`;
   app.querySelectorAll(".acc-row").forEach((row) => {
