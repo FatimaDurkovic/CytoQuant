@@ -54,7 +54,7 @@ const STEPS = {
   ],
   documentation: [
     ["Jump to a section", "Use the numbered contents on the left.", "nav[aria-label='Contents']"],
-    ["Use the achievements carefully", "Each statement lists the run and raw file behind it. Entries marked “non-result” should not go on a résumé.", "#achievements"],
+    ["Read the achievements", "Each statement lists the run and raw file behind it. An entry marked “negative result” reports an expected improvement that did not appear.", "#achievements"],
   ],
 };
 

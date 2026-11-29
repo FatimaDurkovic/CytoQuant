@@ -54,9 +54,9 @@ python scripts/tune_algorithm_c.py --trials 60 --seed 0 --workers 3
 python scripts/run_benchmark.py --config configs/frozen/C.yaml --split test --final-test
 python scripts/build_registry.py
 python site/build/export_site_data.py</pre>`, "Hardware: AMD Ryzen 5 7520U, 7.2 GB RAM, no CUDA GPU.")}
-  ${sec("achievements", 10, "Verified achievements", `<p class="small muted">${ACH.disclaimer} Each statement links to the run and raw file it was generated from; statements that report a non-result are marked and should not be used on a résumé.</p>
+  ${sec("achievements", 10, "Verified achievements", `<p class="small muted">${ACH.disclaimer} Each statement links to the run and raw file it was generated from; one statement reports a negative result (an expected improvement that did not appear) and is included for completeness.</p>
     <ol style="list-style:none;padding:0;margin:0">${ACH.statements.map((s, i) => `<li style="border-top:1px solid #B6B5AC;padding:12px 0">
-      <div style="display:flex;gap:12px;align-items:baseline"><span class="mono">R.${String(i + 1).padStart(2, "0")}</span>${s.resume_suitable === false ? '<span class="tag caution">non-result · not for résumé</span>' : '<span class="tag verified">verified</span>'}</div>
+      <div style="display:flex;gap:12px;align-items:baseline"><span class="mono">R.${String(i + 1).padStart(2, "0")}</span>${s.resume_suitable === false ? '<span class="tag caution">negative result</span>' : '<span class="tag verified">verified</span>'}</div>
       <p style="margin:8px 0 6px">${s.text}</p><p class="meta">run ${s.run_id} · split ${s.split} · n = ${s.sample_size}<br>config ${s.config}${s.baseline_run ? ` · baseline ${s.baseline_run}` : ""}<br>raw ${s.raw_results}</p></li>`).join("")}</ol>`)}
   </div></div>`;
   app.querySelectorAll("[data-go]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); document.getElementById(a.dataset.go).scrollIntoView({ behavior: "smooth" }); }));

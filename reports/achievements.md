@@ -6,7 +6,7 @@ _Generated from saved benchmark files. Research/educational software; not clinic
   - run `20261128-163918_C_optimized_test_9f322420` · split test · n = 50 images / 5720 nuclei · config `configs/frozen/C.yaml (sha256 9f3224209e60)` · raw `results/20261128-163918_C_optimized_test_9f322420/summary.json`
 - Achieved a mean foreground Dice coefficient of 0.927 (95% CI 0.918–0.935) on a held-out fluorescence microscopy test set of 50 images.
   - run `20261128-163918_C_optimized_test_9f322420` · split test · n = 50 images · config `configs/frozen/C.yaml` · raw `results/20261128-163918_C_optimized_test_9f322420/summary.json`
-- **(not for resume use)** NON-RESULT (reported for honesty): counting error was not significantly reduced versus the Otsu baseline (MAE 10.7 -> 11.3 nuclei per image; paired 95% CI of the difference -1.4 to +2.7). The baseline's over- and under-counting partly cancel.
+- Negative result: counting error was not significantly reduced versus the Otsu baseline (MAE 10.7 -> 11.3 nuclei per image; paired 95% CI of the difference -1.4 to +2.7). The baseline's over- and under-counting partly cancel.
   - run `20261128-163918_C_optimized_test_9f322420` · split test · n = 50 images / 5720 nuclei · config `configs/frozen/C.yaml` · baseline `20261128-163553_A_otsu_cc_test_83298764` · raw `results/comparisons/A_otsu_cc_vs_C_optimized_test/comparison.csv`
 - Improved object-level F1 from 0.763 to 0.915 (+15.3 percentage points; paired 95% CI +13.3 to +17.1) over a global-threshold baseline.
   - run `20261128-163918_C_optimized_test_9f322420` · split test · n = 50 images / 5720 nuclei · config `configs/frozen/C.yaml` · baseline `20261128-163553_A_otsu_cc_test_83298764` · raw `results/comparisons/A_otsu_cc_vs_C_optimized_test/comparison.csv`

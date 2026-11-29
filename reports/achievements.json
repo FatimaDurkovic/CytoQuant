@@ -20,7 +20,7 @@
       "resume_suitable": true
     },
     {
-      "text": "NON-RESULT (reported for honesty): counting error was not significantly reduced versus the Otsu baseline (MAE 10.7 -> 11.3 nuclei per image; paired 95% CI of the difference -1.4 to +2.7). The baseline's over- and under-counting partly cancel.",
+      "text": "Negative result: counting error was not significantly reduced versus the Otsu baseline (MAE 10.7 -> 11.3 nuclei per image; paired 95% CI of the difference -1.4 to +2.7). The baseline's over- and under-counting partly cancel.",
       "resume_suitable": false,
       "run_id": "20261128-163918_C_optimized_test_9f322420",
       "baseline_run": "20261128-163553_A_otsu_cc_test_83298764",

@@ -59,7 +59,7 @@ def main():
                    f"of the difference {mae.diff_ci95_low:.1f} to {mae.diff_ci95_high:.1f}) on {meta['n_images']} held-out images.")
             ok = True
         else:
-            txt = (f"NON-RESULT (reported for honesty): counting error was not significantly reduced versus the Otsu "
+            txt = (f"Negative result: counting error was not significantly reduced versus the Otsu "
                    f"baseline (MAE {mae.baseline:.1f} -> {mae.improved:.1f} nuclei per image; paired 95% CI of the difference "
                    f"{mae.diff_ci95_low:+.1f} to {mae.diff_ci95_high:+.1f}). The baseline's over- and under-counting partly cancel.")
             ok = False
@@ -118,7 +118,7 @@ def main():
                                                                    indent=2, ensure_ascii=False), encoding="utf-8")
     md = ["# Verified achievement statements\n", f"_{DISCLAIMER}_\n"]
     for s in out:
-        flag = "" if s.get("resume_suitable", True) else "**(not for resume use)** "
+        flag = ""  # the statement text itself says "Negative result" where it applies
         md.append(f"- {flag}{s['text']}\n  - run `{s['run_id']}` · split {s['split']} · n = {s['sample_size']} · config "
                   f"`{s['config']}`" + (f" · baseline `{s['baseline_run']}`" if s.get("baseline_run") else "")
                   + f" · raw `{s['raw_results']}`")
