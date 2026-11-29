@@ -76,8 +76,8 @@ An editorial, static research website (no framework, no build step): homepage, i
 comparison, quantitative benchmarks, morphology atlas, robustness experiments, failure archive, dataset catalogue
 and research documentation. Every result it shows is exported from the saved result files.
 ```powershell
-.\.venv\Scripts\python.exe siteuild\export_site_data.py
-.\.venv\Scripts\python.exe siteuild\serve.py
+.\.venv\Scripts\python.exe site\build\export_site_data.py
+.\.venv\Scripts\python.exe site\build\serve.py
 ```
 Then open http://localhost:8610. Specimen images are BBBC039 (CC0), contrast-stretched for display only. The workbench
 shows saved results of the frozen configurations; edited parameters are not executed in the browser.
